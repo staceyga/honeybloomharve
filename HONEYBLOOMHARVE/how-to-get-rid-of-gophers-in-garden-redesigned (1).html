@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Battle-tested gopher removal methods: traps, barriers, and when to call a pro. No chewing gum, no ultrasonic stakes—just what actually works.">
+  <meta name="keywords" content="gopher removal, how to get rid of gophers, pocket gophers, garden pests, trapping gophers, gopher control">
+  <meta name="author" content="Honeybloomharve">
+  <title>How to Get Rid of Gophers | Honeybloomharve</title>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="How to Get Rid of Gophers (Without Losing Your Mind or Your Garden)"/>
+  <meta property="og:description" content="My rosebush disappeared overnight. Here's how I fought back—and won—against underground garden terrorists."/>
+  <meta property="og:type" content="article"/>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #1a3a2f;
+      --forest-light: #2d5a4a;
+      --cream: #faf8f5;
+      --cream-dark: #f3f0eb;
+      --burgundy: #8b3a3a;
+      --gold: #c9a959;
+      --soft-pink: #e8c7c1;
+      --earth: #6b5344;
+      --earth-light: #8b7355;
+      --text-primary: #2c2c2c;
+      --text-secondary: #5a5a5a;
+      --text-light: #8a8a8a;
+      --border: #e5e0d8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-primary);
+      line-height: 1.8;
+      font-size: 17px;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--forest);
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-image {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--soft-pink);
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    /* Hero */
+    .article-hero {
+      position: relative;
+      background: var(--earth);
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      padding: 4rem 3rem;
+      color: white;
+      text-align: center;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: inline-block;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 0.25rem;
+    }
+
+    .article-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 400;
+      color: white;
+      margin-bottom: 1.5rem;
+      max-width: 750px;
+      line-height: 1.15;
+    }
+
+    .article-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      max-width: 600px;
+      line-height: 1.5;
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--cream-dark);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .author-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .author-details {
+      font-size: 0.85rem;
+    }
+
+    .author-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      color: var(--forest);
+      font-size: 1rem;
+    }
+
+    .publish-date {
+      color: var(--text-light);
+      font-size: 0.8rem;
+    }
+
+    .reading-time {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-light);
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* Lead Paragraph */
+    .article-lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--text-primary);
+      margin-bottom: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-lead::first-letter {
+      font-size: 4.5rem;
+      float: left;
+      line-height: 0.8;
+      margin-right: 0.5rem;
+      margin-top: 0.15rem;
+      font-weight: 600;
+      color: var(--earth);
+      font-style: normal;
+    }
+
+    /* Article Body */
+    .article-body p {
+      margin-bottom: 1.5rem;
+    }
+
+    .article-body h2 {
+      font-size: 2rem;
+      margin-top: 4rem;
+      margin-bottom: 1.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-body h3 {
+      font-size: 1.4rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--earth);
+    }
+
+    .article-body ul,
+    .article-body ol {
+      margin: 1.5rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .article-body li {
+      margin-bottom: 0.75rem;
+      padding-left: 0.5rem;
+    }
+
+    .article-body li::marker {
+      color: var(--earth);
+    }
+
+    .article-body strong {
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    /* Pull Quote */
+    .pull-quote {
+      margin: 3rem 0;
+      padding: 2.5rem 0;
+      border-top: 3px solid var(--earth);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--earth);
+      position: relative;
+    }
+
+    /* Article Images */
+    .article-image {
+      margin: 3rem -2rem;
+      position: relative;
+    }
+
+    .article-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .article-image figcaption {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      font-style: italic;
+      margin-top: 0.75rem;
+      padding: 0 2rem;
+    }
+
+    /* Image Grid */
+    .image-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin: 3rem 0;
+    }
+
+    .image-grid figure {
+      margin: 0;
+    }
+
+    .image-grid img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .image-grid figcaption {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      font-style: italic;
+      margin-top: 0.5rem;
+      text-align: center;
+    }
+
+    /* Info Card */
+    .info-card {
+      background: var(--earth);
+      color: white;
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .info-card h4 {
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .info-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .info-card li {
+      padding: 0.5rem 0;
+      color: rgba(255,255,255,0.9);
+      padding-left: 1.5rem;
+      position: relative;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .info-card li:last-child {
+      border-bottom: none;
+    }
+
+    .info-card li::before {
+      content: '✗';
+      position: absolute;
+      left: 0;
+      color: #e8c7c1;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--cream-dark);
+      border-left: 4px solid var(--earth);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .highlight-box h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .highlight-box ul,
+    .highlight-box ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .highlight-box li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .highlight-box li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--earth);
+    }
+
+    .highlight-box ol li {
+      counter-increment: step;
+    }
+
+    .highlight-box ol li::before {
+      content: counter(step) ".";
+      font-weight: 600;
+      color: var(--earth);
+    }
+
+    /* Pest ID Cards */
+    .pest-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 2.5rem 0;
+    }
+
+    .pest-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 1.25rem;
+      text-align: center;
+    }
+
+    .pest-card h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+      color: var(--earth);
+    }
+
+    .pest-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* Method Cards */
+    .method-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 2rem;
+      margin: 2rem 0;
+      position: relative;
+    }
+
+    .method-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--gold);
+    }
+
+    .method-card.recommended::before {
+      background: var(--forest);
+    }
+
+    .method-card h4 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .method-card .effectiveness {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+    }
+
+    .method-card.recommended .effectiveness {
+      color: var(--forest);
+    }
+
+    .method-card p {
+      margin-bottom: 1rem;
+    }
+
+    .method-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Steps Box */
+    .steps-box {
+      background: var(--cream-dark);
+      padding: 2rem;
+      margin: 2rem 0;
+      counter-reset: step;
+    }
+
+    .steps-box h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .steps-box ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .steps-box li {
+      padding: 0.75rem 0;
+      padding-left: 2.5rem;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .steps-box li:last-child {
+      border-bottom: none;
+    }
+
+    .steps-box li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      width: 1.75rem;
+      height: 1.75rem;
+      background: var(--earth);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* Section Divider */
+    .section-divider {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .section-divider::before {
+      content: '⚘';
+      color: var(--earth);
+      font-size: 1.5rem;
+    }
+
+    /* Final Thoughts */
+    .final-thoughts {
+      background: linear-gradient(135deg, var(--earth) 0%, var(--forest) 100%);
+      color: white;
+      padding: 3rem;
+      margin-top: 4rem;
+      text-align: center;
+    }
+
+    .final-thoughts h4 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--gold);
+    }
+
+    .final-thoughts p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.9);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--forest);
+      color: white;
+      padding: 4rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-links h4 {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1.5rem;
+      }
+
+      .hero-content {
+        padding: 2rem 1.5rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-container {
+        padding: 2.5rem 1.5rem 4rem;
+      }
+
+      .article-image {
+        margin: 2rem -1.5rem;
+      }
+
+      .article-image figcaption {
+        padding: 0 1.5rem;
+      }
+
+      .image-grid,
+      .pest-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo-container">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Honeybloomharve Logo" class="logo-image">
+        <span class="logo-text">Honeybloomharve</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="article-hero">
+    <div class="hero-content">
+      <span class="article-category">Garden & Pests</span>
+      <h1 class="article-title">How to Get Rid of Gophers</h1>
+      <p class="article-subtitle">Without losing your mind or your garden—battle-tested methods that actually work</p>
+    </div>
+  </section>
+
+  <!-- Meta Bar -->
+  <div class="meta-bar">
+    <div class="meta-inner">
+      <div class="author-info">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Author" class="author-avatar">
+        <div class="author-details">
+          <div class="author-name">Honeybloomharve</div>
+          <div class="publish-date">3 December 2025</div>
+        </div>
+      </div>
+      <span class="reading-time">7 min read</span>
+    </div>
+  </div>
+
+  <!-- Article Content -->
+  <main class="article-container">
+    
+    <p class="article-lead">My prized rosebush disappeared overnight. Not wilted. Not diseased. Just gone. One day it was there, blooming beautifully, and the next morning there was a hole in the ground and a mound of dirt where my rose used to be. That was my introduction to gophers.</p>
+
+    <article class="article-body">
+
+      <p>Those adorable-looking little rodents that live underground and destroy everything you've spent months—sometimes years—growing. They pulled my entire rosebush down into their tunnels. Ate the roots. Left me with nothing but a horseshoe-shaped dirt pile and a lot of rage.</p>
+      
+      <p>If you've ever dealt with gophers, you know exactly what I'm talking about. If you haven't? Count yourself lucky. Because these things are destructive, persistent, and surprisingly difficult to get rid of once they've decided your yard is their personal buffet.</p>
+      
+      <p>Let me save you from the mistakes I made trying to evict my unwelcome underground tenants.</p>
+
+      <div class="image-grid">
+        <figure>
+          <img src="gopers3.avif" alt="Gopher in its natural habitat">
+          <figcaption>The culprit: a pocket gopher</figcaption>
+        </figure>
+        <figure>
+          <img src="gophers1.avif" alt="Gopher damage in garden">
+          <figcaption>Fresh gopher mounds—the telltale sign</figcaption>
+        </figure>
+      </div>
+
+      <div class="pull-quote">
+        <blockquote>
+          "One gopher can create up to 70 mounds per month. And they're prolific breeders."
+        </blockquote>
+      </div>
+
+      <h2>First Things First: Are You Sure It's Gophers?</h2>
+      
+      <p>Before you start a war with an underground enemy, make sure you're fighting the right battle. Gophers, moles, and voles all create mounds and tunnels, but they're different animals with different habits.</p>
+
+      <div class="pest-grid">
+        <div class="pest-card">
+          <h4>Gophers</h4>
+          <p>Fan or horseshoe-shaped mounds. Plugged hole on one side. Eat roots, pull plants underground.</p>
+        </div>
+        <div class="pest-card">
+          <h4>Moles</h4>
+          <p>Volcano-shaped mounds, raised surface ridges. Eat grubs and insects, not plants.</p>
+        </div>
+        <div class="pest-card">
+          <h4>Voles</h4>
+          <p>Surface runways, small holes near shrubs. Chew bark, no large mounds.</p>
+        </div>
+      </div>
+
+      <p>I spent two weeks trying mole remedies before I finally figured out I was dealing with gophers. Learn from my wasted time—identify your pest correctly before you start.</p>
+
+      <h2>Why Gophers Are Such a Problem</h2>
+      
+      <p>Beyond the obvious plant destruction, gophers also:</p>
+      
+      <ul>
+        <li>Chew through irrigation lines (ask me about my £400 sprinkler repair bill)</li>
+        <li>Create tunnels that collapse under foot traffic</li>
+        <li>Undermine patios and walkways</li>
+        <li>Damage underground utility cables</li>
+        <li>Attract predators that cause additional damage</li>
+      </ul>
+
+      <p>The good news: gophers are territorial and solitary. You'll usually only have one gopher per acre. The bad news: that one gopher can do the damage of ten.</p>
+
+      <div class="section-divider"></div>
+
+      <h2>What Doesn't Work (Save Your Money)</h2>
+      
+      <p>Let's get this out of the way first because the internet is full of "miracle" gopher solutions that are complete nonsense.</p>
+
+      <div class="info-card">
+        <h4>Things I Tried That Accomplished Nothing</h4>
+        <ul>
+          <li><strong>Ultrasonic devices</strong> — Gophers completely ignore them</li>
+          <li><strong>Chewing gum</strong> — They don't eat it</li>
+          <li><strong>Vibrating stakes & pinwheels</strong> — Underground means they don't care</li>
+          <li><strong>Flooding tunnels</strong> — Wastes water, gopher seals itself in</li>
+          <li><strong>Mothballs</strong> — Toxic to you, ineffective on them</li>
+          <li><strong>"Gopher purge" plants</strong> — Research says no</li>
+        </ul>
+      </div>
+
+      <p>I wasted weeks and £200 on products that promised easy solutions. There are no easy solutions. There are, however, methods that actually work.</p>
+
+      <h2>Methods That Actually Work</h2>
+
+      <div class="method-card recommended">
+        <h4>Trapping</h4>
+        <div class="effectiveness">Most effective option</div>
+        <p>I resisted trapping for a long time because it seemed complicated and grim. But after losing four more plants, I gave in. Turns out, trapping is the most reliable way to deal with gophers. It's what professionals use for a reason.</p>
+        <p><strong>Trap types:</strong> Macabee (cheap, effective, brutal) or Cinch (easier to set, worth the extra cost).</p>
+      </div>
+
+      <div class="steps-box">
+        <h4>How to Trap a Gopher</h4>
+        <ol>
+          <li>Find fresh mound (moist dirt, recent plug)</li>
+          <li>Probe 12 inches from mound on plug side to find tunnel</li>
+          <li>Dig small hole down to tunnel</li>
+          <li>Set two traps facing both directions</li>
+          <li>Cover hole completely (no light)</li>
+          <li>Check daily, relocate if no catch in 48 hours</li>
+        </ol>
+      </div>
+
+      <div class="method-card">
+        <h4>Barriers and Exclusion</h4>
+        <div class="effectiveness">Best for prevention</div>
+        <p>Bury galvanized gopher mesh 2 feet deep under raised beds or around valuable plants. Labour-intensive but permanent protection.</p>
+        <p>I put wire baskets around replacement fruit trees. Still alive three years later.</p>
+      </div>
+
+      <div class="method-card">
+        <h4>Poison Bait</h4>
+        <div class="effectiveness">Effective but problematic</div>
+        <p>Works but dangerous to pets, children, and wildlife. Use zinc phosphide if you must, avoid strychnine. I won't use it again due to secondary poisoning concerns.</p>
+      </div>
+
+      <div class="method-card">
+        <h4>Natural Predators</h4>
+        <div class="effectiveness">Long-term strategy</div>
+        <p>Barn owls eat 1,000 gophers per year. I installed an owl box—no owls yet. Dogs and cats sometimes help. Don't rely on this alone.</p>
+      </div>
+
+      <figure class="article-image">
+        <img src="gophers2.avif" alt="Gopher trap and damage assessment">
+        <figcaption>Assessing gopher damage and preparing a trapping strategy</figcaption>
+      </figure>
+
+      <div class="section-divider"></div>
+
+      <h2>When to Call a Professional</h2>
+      
+      <p>After three months of DIY attempts, I called pest control. Problem solved in two weeks for £300. Worth every penny.</p>
+
+      <div class="highlight-box">
+        <h4>Call a Pro If:</h4>
+        <ul>
+          <li>You have multiple gophers</li>
+          <li>DIY methods failing after 30 days</li>
+          <li>No time for daily trap checks</li>
+          <li>Damage to expensive landscaping</li>
+        </ul>
+      </div>
+
+      <p>Professionals know exactly where to trap and can help prevent future infestations. No shame in admitting this is above your skill level.</p>
+
+      <h2>Prevention (So You Don't Have to Do This Again)</h2>
+      
+      <p>Once you've eliminated your gopher, make your yard less appealing:</p>
+      
+      <ul>
+        <li>Remove excess vegetation and debris</li>
+        <li>Keep soil compacted where possible</li>
+        <li>Install underground barriers around valuable plants</li>
+        <li>Maintain a tidy yard</li>
+        <li>Plant gopher-resistant species (daffodils, oleander, lavender)</li>
+      </ul>
+
+      <p>If your neighbours have gophers, you might eventually too. In some areas, it's an ongoing battle.</p>
+
+      <h2>The Bottom Line</h2>
+      
+      <p>Getting rid of gophers requires persistence, realistic expectations, and usually multiple strategies.</p>
+      
+      <p>Trapping works best. Poison works but has concerns. Barriers work for prevention. Everything else is hit-or-miss at best.</p>
+      
+      <p>Don't waste time on gadgets and gimmicks. Magic solutions don't exist.</p>
+      
+      <p>And if you're struggling, call a professional. Your garden (and your sanity) will thank you.</p>
+      
+      <p>My rosebush never came back. But I planted a new one inside a wire basket, and it's thriving. The gophers moved on to someone else's yard.</p>
+      
+      <p><em>For now.</em></p>
+
+      <div class="final-thoughts">
+        <h4>Final Thought</h4>
+        <p>There are no magic bullets. But there are proven methods—and persistence wins.</p>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Honeybloomharve</h3>
+        <p>Practical home care and gardening solutions for everyday living. Thoughtful advice for creating spaces that work beautifully.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Honeybloomharve. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

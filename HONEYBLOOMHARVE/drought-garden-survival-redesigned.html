@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Honeybloomharve shares hard-won lessons from brutal drought summers. Learn which plants survive, how to water smarter, and why mulch matters more than you think.">
+  <meta name="keywords" content="drought gardening, water-smart garden, drought-tolerant plants, mulching tips, garden survival">
+  <meta name="author" content="Honeybloomharve">
+  <title>How to Keep Your Garden Alive During a Drought | Honeybloomharve</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="How to Keep Your Garden Alive During a Drought">
+  <meta property="og:description" content="Lessons from brutal drought summers: which plants survive, how to water smarter, and why your hydrangeas might not make it.">
+  <meta property="og:type" content="article">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #1a3a2f;
+      --forest-light: #2d5a4a;
+      --cream: #faf8f5;
+      --cream-dark: #f3f0eb;
+      --burgundy: #8b3a3a;
+      --gold: #c9a959;
+      --soft-pink: #e8c7c1;
+      --earth-brown: #6b5344;
+      --drought-tan: #b8a88a;
+      --text-primary: #2c2c2c;
+      --text-secondary: #5a5a5a;
+      --text-light: #8a8a8a;
+      --border: #e5e0d8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-primary);
+      line-height: 1.8;
+      font-size: 17px;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.25;
+      color: var(--forest);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-image {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--soft-pink);
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    /* Hero */
+    .article-hero {
+      position: relative;
+      background: var(--forest);
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      padding: 4rem 3rem;
+      color: white;
+      text-align: center;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: inline-block;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 0.25rem;
+    }
+
+    .article-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 400;
+      color: white;
+      margin-bottom: 1.5rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.15;
+    }
+
+    .article-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.5;
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--cream-dark);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .author-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .author-details {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .author-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--forest);
+    }
+
+    .publish-date {
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    .reading-time {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 2rem 5rem;
+    }
+
+    /* Lead Paragraph */
+    .article-lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--text-primary);
+      margin-bottom: 2rem;
+    }
+
+    .article-lead::first-letter {
+      font-size: 4.5rem;
+      float: left;
+      line-height: 0.8;
+      margin-right: 0.5rem;
+      margin-top: 0.15rem;
+      font-weight: 600;
+      color: var(--earth-brown);
+      font-style: normal;
+    }
+
+    /* Featured Image */
+    .featured-image {
+      margin: 0 -2rem 3rem;
+    }
+
+    .featured-image img {
+      width: 100%;
+      height: auto;
+      max-height: 500px;
+      object-fit: cover;
+    }
+
+    .featured-image figcaption {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      font-style: italic;
+      text-align: center;
+      margin-top: 1rem;
+      padding: 0 2rem;
+    }
+
+    /* Article Body */
+    .article-body h2 {
+      font-size: 2rem;
+      margin: 3rem 0 1.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-body h3 {
+      font-size: 1.5rem;
+      margin: 2rem 0 1rem;
+      color: var(--forest);
+    }
+
+    .article-body p {
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .article-body ul, .article-body ol {
+      margin: 1.5rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .article-body li {
+      margin-bottom: 0.75rem;
+      color: var(--text-primary);
+    }
+
+    /* Pull Quote */
+    .pull-quote {
+      margin: 3rem 0;
+      padding: 2rem 0;
+      border-top: 3px solid var(--earth-brown);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      font-style: italic;
+      color: var(--forest);
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    /* Info Card */
+    .info-card {
+      background: var(--cream-dark);
+      border-left: 4px solid var(--earth-brown);
+      padding: 1.5rem 2rem;
+      margin: 2rem 0;
+    }
+
+    .info-card h4 {
+      font-size: 1.1rem;
+      color: var(--forest);
+      margin-bottom: 0.75rem;
+    }
+
+    .info-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .info-card ul {
+      margin: 1rem 0 0;
+      padding-left: 1.25rem;
+    }
+
+    .info-card li {
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .highlight-box h4 {
+      font-size: 1.2rem;
+      color: var(--forest);
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--earth-brown);
+    }
+
+    .highlight-box ol {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    .highlight-box li {
+      margin-bottom: 0.75rem;
+    }
+
+    .highlight-box li strong {
+      color: var(--forest);
+    }
+
+    /* Checklist Box */
+    .checklist-box {
+      background: var(--forest);
+      color: white;
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .checklist-box h3 {
+      color: white;
+      font-size: 1.75rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .checklist-box ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem 2rem;
+    }
+
+    .checklist-box li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .checklist-box li::before {
+      content: '✓';
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* Article Image */
+    .article-image {
+      margin: 2.5rem -2rem;
+    }
+
+    .article-image img {
+      width: 100%;
+      height: auto;
+    }
+
+    .article-image figcaption {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      font-style: italic;
+      text-align: center;
+      margin-top: 1rem;
+      padding: 0 2rem;
+    }
+
+    /* Section Divider */
+    .section-divider {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .section-divider::before {
+      content: '❧';
+      color: var(--earth-brown);
+      font-size: 1.5rem;
+    }
+
+    /* Final Thought Box */
+    .final-thought {
+      background: linear-gradient(135deg, var(--forest) 0%, var(--forest-light) 100%);
+      padding: 3rem;
+      margin: 4rem -2rem 0;
+      text-align: center;
+      color: white;
+    }
+
+    .final-thought p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-style: italic;
+      line-height: 1.5;
+      margin: 0;
+      color: white;
+    }
+
+    .final-thought p span {
+      display: block;
+      color: var(--soft-pink);
+      margin-top: 0.5rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0f261f;
+      color: white;
+      padding: 4rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-links h4 {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1.5rem;
+      }
+
+      .hero-content {
+        padding: 3rem 1.5rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .meta-inner {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+      }
+
+      .article-container {
+        padding: 2.5rem 1.5rem 4rem;
+      }
+
+      .featured-image,
+      .article-image {
+        margin-left: -1.5rem;
+        margin-right: -1.5rem;
+      }
+
+      .checklist-box ul {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+      }
+
+      .final-thought {
+        margin-left: -1.5rem;
+        margin-right: -1.5rem;
+        padding: 2rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-container">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Honeybloomharve Logo" class="logo-image">
+        <span class="logo-text">HONEYBLOOMHARVE</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="article-hero">
+    <div class="hero-content">
+      <span class="article-category">Garden & Outdoor</span>
+      <h1 class="article-title">How to Keep Your Garden Alive During a Drought</h1>
+      <p class="article-subtitle">Lessons from my dead hydrangeas—and the plants that survived against all odds</p>
+    </div>
+  </section>
+
+  <!-- Meta Bar -->
+  <div class="meta-bar">
+    <div class="meta-inner">
+      <div class="author-info">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Author" class="author-avatar">
+        <div class="author-details">
+          <span class="author-name">Honeybloomharve</span>
+          <span class="publish-date">1 December 2024</span>
+        </div>
+      </div>
+      <span class="reading-time">10 min read</span>
+    </div>
+  </div>
+
+  <!-- Article Content -->
+  <main class="article-container">
+    
+    <p class="article-lead">Six weeks without rain. Brown grass. Wilted roses. A water bill that made me gasp. Here's what actually saves your garden when drought hits—and what I wish someone had told me before I lost half my plants.</p>
+
+    <figure class="featured-image">
+      <img src="drought tolerant.avif" alt="Drought-resistant garden thriving in dry conditions">
+      <figcaption>A garden designed to survive drought doesn't have to sacrifice beauty</figcaption>
+    </figure>
+
+    <article class="article-body">
+
+      <h2>My Hydrangeas Gave Up on Life</h2>
+      
+      <p>So last summer—actually, wait, it was two summers ago, the year my hydrangeas basically gave up on life—we had this brutal drought.</p>
+      
+      <p>I'm talking six weeks without a drop of rain. The grass turned that sad, crunchy brown colour. My neighbour's roses looked like they'd been through a war. And my vegetable garden? Let's just say the tomatoes never recovered and I still haven't emotionally processed it.</p>
+      
+      <p>Standing in my backyard with the hose at 7 AM, watching my water bill climb while my plants wilted anyway, I realised I had absolutely no idea what I was doing. Sure, I could design a beautiful outdoor space, spec the perfect patio furniture, choose planters that photograph like a dream. But actually keeping things alive when there's no rain for weeks on end?</p>
+      
+      <p>Totally different skill set.</p>
+      
+      <p>That summer taught me more about drought gardening than any article or landscaping course ever could. Some plants made it. Most didn't. And I learned—painfully, expensively—which strategies actually work and which ones are basically just throwing money and water at a problem that needs a smarter solution.</p>
+
+      <div class="section-divider"></div>
+
+      <h2>The Brutal Truth About Gardens and Drought</h2>
+      
+      <p>Here's what nobody wants to admit: when there's a real drought, not everything survives.</p>
+      
+      <p>I know. That's not what you want to hear. You want me to tell you there's some magic trick that keeps everything lush and green even when it hasn't rained in two months. But that's not reality, and pretending otherwise just sets you up for disappointment and a massive water bill.</p>
+      
+      <p>The goal during drought isn't to keep your garden looking like it's May in Seattle. The goal is strategic triage—saving what matters most, letting go of what you can replace, and making smart choices so you're not out there every morning with a hose wondering why you even tried to grow anything.</p>
+
+      <div class="highlight-box">
+        <h4>The Priority List I Wish Someone Had Given Me</h4>
+        <ol>
+          <li><strong>Established trees</strong> — Expensive to replace, take years to mature</li>
+          <li><strong>Perennials you've invested in</strong> — Come back year after year</li>
+          <li><strong>Vegetable crops during critical periods</strong> — Flowering and fruit set</li>
+          <li><strong>Drought-sensitive shrubs</strong> — Hydrangeas, azaleas, etc.</li>
+          <li><strong>Everything else</strong> — Annuals, new plantings, impulse buys</li>
+        </ol>
+      </div>
+      
+      <p>And your lawn? Let it go dormant. I'm serious. That brown grass isn't dead—it's sleeping. The roots are fine, and it'll green up again when rain returns. Fighting to keep a lawn green during drought is like bailing water out of a sinking boat with a teaspoon. Pointless and exhausting.</p>
+
+      <h2>Mulch Like Your Garden's Life Depends On It</h2>
+      
+      <p>If I could go back and tell my past self just one thing before that catastrophic drought summer, it would be this: mulch everything. Now. Yesterday. Before the dry spell even starts.</p>
+      
+      <p>I didn't mulch properly that year. I had maybe an inch of bark chips scattered around here and there, mostly for aesthetics. Totally insufficient.</p>
+
+      <div class="pull-quote">
+        <blockquote>"Proper mulch is 2–3 inches deep of organic material. It shades the soil, keeps it cooler, slows evaporation, and prevents weeds competing for moisture."</blockquote>
+      </div>
+      
+      <p>After that summer, I went full mulch-obsessed. Every bed, every tree, every shrub got a thick blanket of wood chips. The next time we had a dry spell (last July, lasted about three weeks), the difference was dramatic. My garden stayed healthier with half the watering.</p>
+
+      <div class="info-card">
+        <h4>How to Mulch Properly</h4>
+        <ul>
+          <li>Pull back existing mulch</li>
+          <li>Water soil thoroughly first</li>
+          <li>Lay down 2–3 inches of new mulch</li>
+          <li>Keep mulch away from stems and trunks</li>
+          <li>Use straw for vegetable gardens</li>
+        </ul>
+      </div>
+
+      <figure class="article-image">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=80" alt="Garden beds with proper mulch coverage">
+        <figcaption>A thick layer of mulch can reduce watering needs by up to 50%</figcaption>
+      </figure>
+
+      <h2>Watering Deeply vs. Watering Often</h2>
+      
+      <p>My watering strategy before the Great Drought Disaster of 2022 was: run around with a hose every day or two, giving everything a quick drink. This is—it turns out—exactly wrong.</p>
+      
+      <p>Shallow, frequent watering encourages roots to stay near the surface where they're vulnerable to heat and drying out. You want deep roots that go down, down, down into the cooler, moister soil below.</p>
+
+      <div class="info-card">
+        <h4>The Deep Watering Method</h4>
+        <ul>
+          <li>Water less frequently but for longer</li>
+          <li>Let water soak deep into the soil</li>
+          <li>Apply 1 inch of water once a week (for established plants)</li>
+          <li>Use soaker hoses or drip irrigation</li>
+          <li>Water in early morning to minimize evaporation</li>
+        </ul>
+      </div>
+      
+      <p>I invested in soaker hoses after that summer. Best garden purchase I've ever made. I lay them under the mulch in my main beds, connect them to a timer, and let them run for about an hour once a week during dry spells. The slow, consistent moisture goes exactly where it needs to go—to the roots—instead of evaporating into the air.</p>
+
+      <h2>The "Let It Die" Conversation</h2>
+      
+      <p>This is the hard part. Sometimes you have to let plants die.</p>
+      
+      <p>I know. It hurts. That clematis you've been nursing for three years? The fuchsia that finally started flowering beautifully? The annuals you paid £40 for at the garden centre last month?</p>
+      
+      <p>Some of them aren't going to make it. And trying to save everything means you might lose everything instead, because you're spreading your limited water resources too thin.</p>
+
+      <div class="pull-quote">
+        <blockquote>"Triage means accepting that trying to save everything could mean losing everything. Focus your resources where they'll make the biggest difference."</blockquote>
+      </div>
+
+      <h2>What About Container Plants?</h2>
+      
+      <p>Spoiler: they're the first to go.</p>
+      
+      <p>Pots dry out insanely fast. That beautiful container garden on your patio? It might need water twice a day during hot, dry weather.</p>
+
+      <div class="info-card">
+        <h4>Options for Container Plants During Drought</h4>
+        <ul>
+          <li>Move them to shadier spots</li>
+          <li>Group containers together (creates microclimate)</li>
+          <li>Reduce the number of containers drastically</li>
+          <li>Use larger pots (hold moisture longer)</li>
+          <li>Add water-retaining crystals to soil</li>
+          <li>Be realistic about which ones matter most</li>
+        </ul>
+      </div>
+      
+      <p>This year, I cut my container plantings by 70%. Just a few pots near the front door with succulents. Everything else went into the ground.</p>
+
+      <h2>The Lawn Conversation</h2>
+      
+      <p>Why I stopped caring if it's brown.</p>
+      
+      <p>Dormant grass isn't dead grass. The crown and roots are fine. The grass is just conserving energy and water. Consider this: an average lawn needs about 30,000 gallons of water per season. That water could keep your trees alive. The lawn can recover. Dead trees can't.</p>
+
+      <div class="info-card">
+        <h4>What I Do With My Lawn During Drought</h4>
+        <ul>
+          <li>Let it go brown (it's dormant, not dead)</li>
+          <li>Raise the mower height</li>
+          <li>Leave clippings on the ground</li>
+          <li>Water once every 7–10 days if drought exceeds 1 month</li>
+        </ul>
+      </div>
+
+      <h2>Gray Water and Getting Creative</h2>
+      
+      <p>Grey water—water from sinks, showers, washing machines—can be used in your garden.</p>
+      
+      <p>I started keeping a basin in my kitchen sink to catch water while rinsing dishes. On an average day, I collect 2–3 gallons. Over a week, that's 15–20 gallons going to my garden instead of down the drain.</p>
+      
+      <p>My shower has a bucket in it now. My husband thinks I've lost it. My plants disagree.</p>
+
+      <div class="info-card">
+        <h4>Grey Water Rules</h4>
+        <ul>
+          <li>Don't use water with harsh chemicals or bleach</li>
+          <li>Don't apply directly to edible plant parts</li>
+          <li>Use within 24 hours</li>
+          <li>Alternate with fresh water occasionally</li>
+          <li>Check local regulations first</li>
+        </ul>
+      </div>
+
+      <h2>The Aftermath</h2>
+      
+      <p>When rain finally came, I made another mistake: I got overeager about replacing everything that died. Don't do this.</p>
+
+      <div class="highlight-box">
+        <h4>What to Do After the Drought Ends</h4>
+        <ol>
+          <li><strong>Take notes</strong> on what died and what thrived</li>
+          <li><strong>Wait until spring</strong> to replant—soil needs time to recover</li>
+          <li><strong>Amend soil aggressively</strong> with compost</li>
+          <li><strong>Redesign with drought in mind</strong> (hydrozoning)</li>
+          <li><strong>Improve irrigation</strong> before the next dry season</li>
+        </ol>
+      </div>
+      
+      <p>The drought two years ago fundamentally changed how I garden. My current outdoor spaces are more sustainable, less stressful to maintain, and ready for the next dry spell.</p>
+
+      <div class="section-divider"></div>
+
+      <h2>The Bottom Line</h2>
+      
+      <p>Drought gardening isn't about tricks or hacks. It's about working with reality instead of against it.</p>
+      
+      <p>Prioritise what matters. Mulch heavily. Water deeply but infrequently. Improve your soil. Choose plants adapted to your climate. Let your lawn go dormant without guilt. Use every drop of water efficiently.</p>
+      
+      <p>Some plants will die. That's not failure—that's information. Replace them with something tougher.</p>
+      
+      <p>My garden survived last summer's dry spell with minimal intervention. Not because I suddenly became an expert gardener, but because I learned from previous disasters and made structural changes that set me up for success.</p>
+      
+      <p>Your future drought-stressed self will thank you. Trust me on this one.</p>
+
+      <div class="checklist-box">
+        <h3>Drought Garden Survival Checklist</h3>
+        <ul>
+          <li>Prioritise established trees and valuable perennials</li>
+          <li>Apply 2–3 inches of mulch everywhere</li>
+          <li>Water deeply once weekly instead of daily</li>
+          <li>Water in early morning to minimise evaporation</li>
+          <li>Install soaker hoses or drip irrigation</li>
+          <li>Let lawn go dormant—it will recover</li>
+          <li>Amend soil with compost to improve water retention</li>
+          <li>Choose drought-tolerant plants for future plantings</li>
+          <li>Collect and reuse grey water where possible</li>
+          <li>Remove weeds that compete for moisture</li>
+          <li>Reduce or eliminate container plantings</li>
+          <li>Skip fertiliser during drought periods</li>
+          <li>Take notes for post-drought redesign</li>
+        </ul>
+      </div>
+
+      <div class="final-thought">
+        <p>The best time to make your garden drought-resistant was five years ago.<span>The second best time is right now.</span></p>
+      </div>
+
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Honeybloomharve</h3>
+        <p>Practical home care and gardening solutions for everyday living. Thoughtful advice for creating spaces that work beautifully.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Honeybloomharve. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Honeybloomharve. Learn how we collect, use, and protect your information when you visit our website.">
+  <meta name="author" content="Honeybloomharve">
+  <title>Privacy Policy | Honeybloomharve</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #1a3a2f;
+      --forest-light: #2d5a4a;
+      --cream: #faf8f5;
+      --cream-dark: #f3f0eb;
+      --burgundy: #8b3a3a;
+      --gold: #c9a959;
+      --soft-pink: #e8c7c1;
+      --text-primary: #2c2c2c;
+      --text-secondary: #5a5a5a;
+      --text-light: #8a8a8a;
+      --border: #e5e0d8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-primary);
+      line-height: 1.8;
+      font-size: 17px;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--forest);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-image {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--soft-pink);
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    /* Hero */
+    .page-hero {
+      position: relative;
+      background: var(--forest);
+      padding: 8rem 2rem 6rem;
+      text-align: center;
+    }
+
+    .page-hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .page-hero-tagline {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .page-hero-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 400;
+      color: white;
+      margin-bottom: 1.5rem;
+      line-height: 1.15;
+    }
+
+    .page-hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.8);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Content */
+    .page-content {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 5rem 2rem;
+    }
+
+    .last-updated {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lead-paragraph {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--text-primary);
+      margin-bottom: 3rem;
+    }
+
+    .policy-section {
+      margin-bottom: 3rem;
+    }
+
+    .policy-section h2 {
+      font-size: 1.75rem;
+      margin-bottom: 1.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .section-number {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .policy-section p {
+      margin-bottom: 1.25rem;
+      color: var(--text-primary);
+    }
+
+    .policy-section ul {
+      list-style: none;
+      margin: 1.5rem 0;
+      padding: 0;
+    }
+
+    .policy-section li {
+      padding: 0.6rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .policy-section li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    .policy-section strong {
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--cream-dark);
+      border-left: 4px solid var(--gold);
+      padding: 1.5rem 2rem;
+      margin: 2rem 0;
+    }
+
+    .highlight-box p {
+      margin: 0;
+    }
+
+    /* Contact Box */
+    .contact-box {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 2rem;
+      margin-top: 3rem;
+      text-align: center;
+    }
+
+    .contact-box h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-box p {
+      margin-bottom: 1rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-email {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      color: var(--forest);
+      font-weight: 600;
+    }
+
+    /* Section Divider */
+    .section-divider {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .section-divider::before {
+      content: '❧';
+      color: var(--gold);
+      font-size: 1.25rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0f261f;
+      color: white;
+      padding: 4rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-links h4 {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1.5rem;
+      }
+
+      .page-hero {
+        padding: 6rem 1.5rem 4rem;
+      }
+
+      .page-content {
+        padding: 3rem 1.5rem;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-container">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Honeybloomharve Logo" class="logo-image">
+        <span class="logo-text">HONEYBLOOMHARVE</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="page-hero-tagline">Legal</p>
+      <h1 class="page-hero-title">Privacy Policy</h1>
+      <p class="page-hero-subtitle">How we collect, use, and protect your information</p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <main class="page-content">
+    
+    <p class="last-updated">Last updated: January 2025</p>
+
+    <p class="lead-paragraph">At Honeybloomharve, your privacy matters to us. This Privacy Policy outlines how we collect, use, and safeguard your information when you visit our website.</p>
+
+    <div class="policy-section">
+      <h2><span class="section-number">01</span> Information We Collect</h2>
+      <p>We may collect the following information:</p>
+      <ul>
+        <li><strong>Personal Information</strong> you voluntarily provide (e.g., name, email address)</li>
+        <li><strong>Non-personal data</strong> such as browser type, device, pages viewed, and approximate location</li>
+        <li>Cookies and analytics tools used to improve performance and user experience</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2><span class="section-number">02</span> How We Use Your Information</h2>
+      <p>We use the information we collect to:</p>
+      <ul>
+        <li>Improve website performance and content</li>
+        <li>Respond to enquiries or messages</li>
+        <li>Send newsletters (only if you subscribe)</li>
+        <li>Ensure website security and functionality</li>
+      </ul>
+
+      <div class="highlight-box">
+        <p>We do <strong>not</strong> sell, rent, or share your personal information with third parties for marketing purposes.</p>
+      </div>
+    </div>
+
+    <div class="policy-section">
+      <h2><span class="section-number">03</span> Third-Party Services</h2>
+      <p>We may use trusted third-party services such as Google Analytics, advertising networks, and email platforms. These services may collect limited data necessary for functionality and performance.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2><span class="section-number">04</span> Cookies</h2>
+      <p>Cookies help us understand how visitors use Honeybloomharve. You may disable cookies in your browser settings if you prefer.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2><span class="section-number">05</span> Data Protection</h2>
+      <p>We apply reasonable security measures to protect the information you share with us. However, no method of online transmission is 100% secure.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2><span class="section-number">06</span> Your Rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li>Request deletion of your personal information</li>
+        <li>Unsubscribe from emails at any time</li>
+        <li>Disable cookies at your discretion</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2><span class="section-number">07</span> Children's Privacy</h2>
+      <p>We do not knowingly collect data from children under 13. If such information is identified, we will delete it promptly.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2><span class="section-number">08</span> Changes to This Policy</h2>
+      <p>We may update this Privacy Policy occasionally. The updated version will always be posted on this page with a revised "Last updated" date.</p>
+    </div>
+
+    <div class="contact-box">
+      <h3>Questions?</h3>
+      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <p class="contact-email">contact@honeybloomharve.com</p>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Honeybloomharve</h3>
+        <p>Practical home care and gardening solutions for everyday living. Thoughtful advice for creating spaces that work beautifully.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Honeybloomharve. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

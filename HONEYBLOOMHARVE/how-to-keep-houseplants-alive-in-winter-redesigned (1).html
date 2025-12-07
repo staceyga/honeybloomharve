@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stop killing your houseplants every winter. Practical secrets for keeping your plants thriving through the cold months—no grow lights, no drama, just smart adjustments.">
+  <meta name="keywords" content="winter plant care, houseplants winter, keep plants alive winter, indoor plant care, winter gardening, plant care tips">
+  <meta name="author" content="Honeybloomharve">
+  <title>How to Keep Your Plants Alive This Winter | Honeybloomharve</title>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="How to Actually Keep Your Plants Alive This Winter"/>
+  <meta property="og:description" content="The simple winter houseplant care routine that keeps 50+ plants thriving—no grow lights, no drama."/>
+  <meta property="og:type" content="article"/>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #1a3a2f;
+      --forest-light: #2d5a4a;
+      --cream: #faf8f5;
+      --cream-dark: #f3f0eb;
+      --burgundy: #8b3a3a;
+      --gold: #c9a959;
+      --soft-pink: #e8c7c1;
+      --plant-green: #4a7c59;
+      --plant-light: #6b9b7a;
+      --text-primary: #2c2c2c;
+      --text-secondary: #5a5a5a;
+      --text-light: #8a8a8a;
+      --border: #e5e0d8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-primary);
+      line-height: 1.8;
+      font-size: 17px;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--forest);
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-image {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--soft-pink);
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    /* Hero */
+    .article-hero {
+      position: relative;
+      background: var(--plant-green);
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      padding: 4rem 3rem;
+      color: white;
+      text-align: center;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: inline-block;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 0.25rem;
+    }
+
+    .article-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 400;
+      color: white;
+      margin-bottom: 1.5rem;
+      max-width: 750px;
+      line-height: 1.15;
+    }
+
+    .article-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      max-width: 600px;
+      line-height: 1.5;
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--cream-dark);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .author-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .author-details {
+      font-size: 0.85rem;
+    }
+
+    .author-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      color: var(--forest);
+      font-size: 1rem;
+    }
+
+    .publish-date {
+      color: var(--text-light);
+      font-size: 0.8rem;
+    }
+
+    .reading-time {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-light);
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* Lead Paragraph */
+    .article-lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--text-primary);
+      margin-bottom: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-lead::first-letter {
+      font-size: 4.5rem;
+      float: left;
+      line-height: 0.8;
+      margin-right: 0.5rem;
+      margin-top: 0.15rem;
+      font-weight: 600;
+      color: var(--plant-green);
+      font-style: normal;
+    }
+
+    /* Article Body */
+    .article-body p {
+      margin-bottom: 1.5rem;
+    }
+
+    .article-body h2 {
+      font-size: 2rem;
+      margin-top: 4rem;
+      margin-bottom: 1.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-body h3 {
+      font-size: 1.4rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--forest-light);
+    }
+
+    .article-body ul,
+    .article-body ol {
+      margin: 1.5rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .article-body li {
+      margin-bottom: 0.75rem;
+      padding-left: 0.5rem;
+    }
+
+    .article-body li::marker {
+      color: var(--plant-green);
+    }
+
+    .article-body strong {
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    /* Pull Quote */
+    .pull-quote {
+      margin: 3rem 0;
+      padding: 2.5rem 0;
+      border-top: 3px solid var(--plant-green);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--plant-green);
+      position: relative;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--cream-dark);
+      border-left: 4px solid var(--plant-green);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .highlight-box h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .highlight-box ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .highlight-box li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .highlight-box li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--plant-green);
+    }
+
+    /* Article Images */
+    .article-image {
+      margin: 3rem -2rem;
+      position: relative;
+    }
+
+    .article-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .article-image figcaption {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      font-style: italic;
+      margin-top: 0.75rem;
+      padding: 0 2rem;
+    }
+
+    /* Info Card */
+    .info-card {
+      background: var(--plant-green);
+      color: white;
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .info-card h4 {
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .info-card p {
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+
+    .info-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0 0;
+    }
+
+    .info-card li {
+      padding: 0.4rem 0;
+      color: rgba(255,255,255,0.9);
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .info-card li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    /* Tip Cards */
+    .tip-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin: 2.5rem 0;
+    }
+
+    .tip-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+      position: relative;
+    }
+
+    .tip-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--plant-green);
+    }
+
+    .tip-card.warning::before {
+      background: var(--burgundy);
+    }
+
+    .tip-card h4 {
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .tip-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .tip-card li {
+      padding: 0.4rem 0;
+      padding-left: 1.25rem;
+      position: relative;
+      font-size: 0.95rem;
+    }
+
+    .tip-card li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--plant-green);
+    }
+
+    .tip-card.warning li::before {
+      content: '!';
+      color: var(--burgundy);
+      font-weight: bold;
+    }
+
+    /* Plant Categories */
+    .plant-category {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .plant-category.easy {
+      border-left: 4px solid var(--plant-green);
+    }
+
+    .plant-category.difficult {
+      border-left: 4px solid var(--gold);
+    }
+
+    .plant-category h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .plant-category .label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+    }
+
+    .plant-category.easy .label {
+      color: var(--plant-green);
+    }
+
+    .plant-category.difficult .label {
+      color: var(--gold);
+    }
+
+    .plant-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .plant-tag {
+      background: var(--cream-dark);
+      padding: 0.35rem 0.75rem;
+      font-size: 0.85rem;
+      border-radius: 2px;
+    }
+
+    /* Checklist */
+    .checklist {
+      background: var(--cream-dark);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .checklist h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .checklist ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      columns: 2;
+      column-gap: 2rem;
+    }
+
+    .checklist li {
+      padding: 0.5rem 0;
+      padding-left: 1.75rem;
+      position: relative;
+      break-inside: avoid;
+    }
+
+    .checklist li::before {
+      content: '☐';
+      position: absolute;
+      left: 0;
+      color: var(--plant-green);
+      font-size: 1.1rem;
+    }
+
+    /* Section Divider */
+    .section-divider {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .section-divider::before {
+      content: '✿';
+      color: var(--plant-green);
+      font-size: 1.5rem;
+    }
+
+    /* Final Thoughts */
+    .final-thoughts {
+      background: linear-gradient(135deg, var(--plant-green) 0%, var(--forest) 100%);
+      color: white;
+      padding: 3rem;
+      margin-top: 4rem;
+      text-align: center;
+    }
+
+    .final-thoughts h4 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--gold);
+    }
+
+    .final-thoughts p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.9);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--forest);
+      color: white;
+      padding: 4rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-links h4 {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1.5rem;
+      }
+
+      .hero-content {
+        padding: 2rem 1.5rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-container {
+        padding: 2.5rem 1.5rem 4rem;
+      }
+
+      .article-image {
+        margin: 2rem -1.5rem;
+      }
+
+      .article-image figcaption {
+        padding: 0 1.5rem;
+      }
+
+      .tip-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .checklist ul {
+        columns: 1;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo-container">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Honeybloomharve Logo" class="logo-image">
+        <span class="logo-text">Honeybloomharve</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="article-hero">
+    <div class="hero-content">
+      <span class="article-category">Garden & Plants</span>
+      <h1 class="article-title">How to Actually Keep Your Plants Alive This Winter</h1>
+      <p class="article-subtitle">Without the drama, the grow lights, or the guilt—just smart, simple adjustments that work</p>
+    </div>
+  </section>
+
+  <!-- Meta Bar -->
+  <div class="meta-bar">
+    <div class="meta-inner">
+      <div class="author-info">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Author" class="author-avatar">
+        <div class="author-details">
+          <div class="author-name">Honeybloomharve</div>
+          <div class="publish-date">3 December 2025</div>
+        </div>
+      </div>
+      <span class="reading-time">12 min read</span>
+    </div>
+  </div>
+
+  <!-- Article Content -->
+  <main class="article-container">
+    
+    <p class="article-lead">Every November, without fail, houseplants start dropping leaves like it's autumn indoors. Brown tips. Yellow leaves. Entire stems collapsing. But winter doesn't have to be a plant graveyard. Here's the simple routine that keeps 50+ plants thriving through the cold months.</p>
+
+    <article class="article-body">
+
+      <h2>The Winter Plant Massacre (And How to Stop It)</h2>
+      
+      <p>I used to panic-water. Move plants to the sunniest window. Whisper apologies. Nothing worked.</p>
+      
+      <p>Then I learned the truth: <strong>winter isn't just cold—it's a completely different growing environment</strong>. Shorter days. Dry air. Temperature swings. Your plants aren't being dramatic—they're stressed.</p>
+      
+      <p>After three winters of trial and error (and way too many plant funerals), I finally cracked the code. Now my plants not only survive winter—they <em>thrive</em>.</p>
+      
+      <p>Here's exactly what I do. No grow lights. No humidifiers. No fancy gadgets. Just smart, simple adjustments that work.</p>
+
+      <figure class="article-image">
+        <img src="plantsalive2.avif" alt="Healthy houseplants thriving in winter conditions">
+        <figcaption>With the right adjustments, houseplants can thrive even in the darkest months</figcaption>
+      </figure>
+
+      <div class="pull-quote">
+        <blockquote>
+          "Most houseplant deaths aren't from cold—they're from light starvation."
+        </blockquote>
+      </div>
+
+      <h2>The #1 Killer: Not Enough Light</h2>
+      
+      <p>In summer, your plants get 14+ hours of daylight. In winter? Maybe 8. That's a 40% drop in energy.</p>
+      
+      <p>Most houseplant deaths aren't from cold—they're from light starvation. Your plant is literally running out of fuel.</p>
+
+      <div class="info-card">
+        <h4>Winter Light Hacks</h4>
+        <ul>
+          <li>Move plants closer to windows (within 1–2 feet)</li>
+          <li>Clean your windows—dust blocks 20% of light</li>
+          <li>Rotate plants weekly for even exposure</li>
+          <li>Reflect light with white walls or mirrors nearby</li>
+          <li>Accept lower growth—it's completely normal</li>
+        </ul>
+      </div>
+
+      <p><strong>Pro tip:</strong> South-facing windows are gold in winter. North-facing? Only snake plants and ZZ plants will tolerate that low light.</p>
+
+      <div class="section-divider"></div>
+
+      <h2>Watering: The Winter Adjustment</h2>
+      
+      <p>Here's where most people go wrong. They keep watering on their summer schedule, and their plants drown in soggy soil that never dries out.</p>
+      
+      <p>In winter, your plants need <strong>50% less water</strong>. Less light means less photosynthesis, which means less water uptake. It's that simple.</p>
+
+      <div class="tip-grid">
+        <div class="tip-card">
+          <h4>Do This</h4>
+          <ul>
+            <li>Check soil before watering—always</li>
+            <li>Wait until top 2 inches are dry</li>
+            <li>Water less frequently, same amount</li>
+            <li>Use room-temperature water</li>
+            <li>Empty saucers after 30 minutes</li>
+          </ul>
+        </div>
+        <div class="tip-card warning">
+          <h4>Avoid This</h4>
+          <ul>
+            <li>Watering on a fixed schedule</li>
+            <li>Cold tap water straight from pipes</li>
+            <li>Letting plants sit in water</li>
+            <li>Misting as a watering substitute</li>
+            <li>Assuming wilting means thirst</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Humidity: The Hidden Stressor</h2>
+      
+      <p>Central heating drops indoor humidity to desert levels—sometimes below 30%. Your tropical plants evolved in 60-80% humidity. No wonder they're struggling.</p>
+
+      <div class="highlight-box">
+        <h4>Easy Humidity Fixes</h4>
+        <ul>
+          <li><strong>Group plants together</strong> — they create their own microclimate</li>
+          <li><strong>Pebble trays</strong> — water evaporates around the plant</li>
+          <li><strong>Move to the bathroom</strong> — natural humidity from showers</li>
+          <li><strong>Keep away from radiators</strong> — direct heat is brutal</li>
+        </ul>
+      </div>
+
+      <p>You don't need a humidifier. Grouping plants together and using pebble trays gets most plants through winter just fine.</p>
+
+      <figure class="article-image">
+        <img src="plantsalive2.avif" alt="Plants positioned for optimal winter care">
+        <figcaption>Grouping plants together creates a beneficial microclimate</figcaption>
+      </figure>
+
+      <div class="section-divider"></div>
+
+      <h2>Temperature: The Draft Problem</h2>
+      
+      <p>Most houseplants are happy at normal room temperature (18-22°C). The problem isn't the cold—it's the <em>inconsistency</em>.</p>
+      
+      <ul>
+        <li>Cold draughts from windows and doors</li>
+        <li>Hot blasts from radiators and heating vents</li>
+        <li>Temperature swings between day and night</li>
+      </ul>
+      
+      <p>Check where your plants are sitting. If they're near a draughty window or directly above a radiator, that's your problem.</p>
+
+      <h2>Pests: They Love Winter Too</h2>
+      
+      <p>Warm, dry indoor air is paradise for spider mites, mealybugs, and scale. And stressed plants are more vulnerable.</p>
+      
+      <p>Inspect your plants weekly. Check the undersides of leaves, the stems, and where leaves meet the stem. Catching pests early is everything.</p>
+
+      <div class="highlight-box">
+        <h4>Weekly Pest Patrol</h4>
+        <ul>
+          <li>Check undersides of leaves for tiny dots (spider mites)</li>
+          <li>Look for white cottony patches (mealybugs)</li>
+          <li>Feel stems for bumps (scale)</li>
+          <li>Watch for sticky residue on leaves or nearby surfaces</li>
+        </ul>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <h2>Your Winter Plant Care Checklist</h2>
+
+      <div class="checklist">
+        <h4>Weekly Winter Routine</h4>
+        <ul>
+          <li>Move plants closer to windows</li>
+          <li>Clean windows for maximum light</li>
+          <li>Water 50% less than summer</li>
+          <li>Check soil before watering</li>
+          <li>Group plants for humidity</li>
+          <li>Avoid cold draughts</li>
+          <li>Keep away from heat vents</li>
+          <li>Inspect for pests</li>
+          <li>Rotate plants weekly</li>
+          <li>Accept slower growth</li>
+        </ul>
+      </div>
+
+      <h2>Which Plants Handle Winter Best?</h2>
+
+      <div class="plant-category easy">
+        <h4>Thrive in Winter</h4>
+        <div class="label">Low maintenance — will forgive your mistakes</div>
+        <div class="plant-list">
+          <span class="plant-tag">Snake Plant</span>
+          <span class="plant-tag">ZZ Plant</span>
+          <span class="plant-tag">Pothos</span>
+          <span class="plant-tag">Peace Lily</span>
+          <span class="plant-tag">Cast Iron Plant</span>
+          <span class="plant-tag">Spider Plant</span>
+          <span class="plant-tag">Dracaena</span>
+        </div>
+      </div>
+
+      <div class="plant-category difficult">
+        <h4>Need Extra Love</h4>
+        <div class="label">High maintenance — watch these closely</div>
+        <div class="plant-list">
+          <span class="plant-tag">Fiddle Leaf Fig</span>
+          <span class="plant-tag">Calathea</span>
+          <span class="plant-tag">Maidenhair Fern</span>
+          <span class="plant-tag">Bird of Paradise</span>
+          <span class="plant-tag">String of Pearls</span>
+          <span class="plant-tag">Alocasia</span>
+          <span class="plant-tag">Boston Fern</span>
+        </div>
+      </div>
+
+      <div class="final-thoughts">
+        <h4>Final Thought</h4>
+        <p>Winter doesn't have to be a plant graveyard. Adjust. Observe. Relax. Your plants will thank you come spring.</p>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Honeybloomharve</h3>
+        <p>Practical home care and gardening solutions for everyday living. Thoughtful advice for creating spaces that work beautifully.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Honeybloomharve. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

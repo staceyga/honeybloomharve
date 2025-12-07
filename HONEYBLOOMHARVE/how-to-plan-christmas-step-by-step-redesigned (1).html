@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The ultimate guide to planning a perfect, stress-free Christmas. Timeline, checklists, meal planning, and gift organization — all in one place.">
+  <meta name="keywords" content="Christmas planning, holiday organization, Christmas timeline, stress-free Christmas, Christmas checklist, holiday meal planning">
+  <meta name="author" content="Honeybloomharve">
+  <title>Your Complete Christmas Planning Guide | Honeybloomharve</title>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Your Complete Christmas Planning Guide: Stress-Free Holiday Organization"/>
+  <meta property="og:description" content="The ultimate guide to planning a perfect, stress-free Christmas. Timeline, checklists, meal planning, and gift organization — all in one place."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:image" content="https://images.unsplash.com/photo-1543589077-579c44b2e3e5?w=1600&q=80"/>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #1a3a2f;
+      --forest-light: #2d5a4a;
+      --cream: #faf8f5;
+      --cream-dark: #f3f0eb;
+      --burgundy: #8b3a3a;
+      --gold: #c9a959;
+      --soft-pink: #e8c7c1;
+      --christmas-red: #a63d40;
+      --christmas-green: #3a5a40;
+      --text-primary: #2c2c2c;
+      --text-secondary: #5a5a5a;
+      --text-light: #8a8a8a;
+      --border: #e5e0d8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-primary);
+      line-height: 1.8;
+      font-size: 17px;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--forest);
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-image {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--soft-pink);
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    /* Hero */
+    .article-hero {
+      position: relative;
+      background: var(--christmas-green);
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      padding: 4rem 3rem;
+      color: white;
+      text-align: center;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: inline-block;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 0.25rem;
+    }
+
+    .article-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 400;
+      color: white;
+      margin-bottom: 1.5rem;
+      max-width: 750px;
+      line-height: 1.15;
+    }
+
+    .article-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      max-width: 600px;
+      line-height: 1.5;
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--cream-dark);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .author-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .author-details {
+      font-size: 0.85rem;
+    }
+
+    .author-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      color: var(--forest);
+      font-size: 1rem;
+    }
+
+    .publish-date {
+      color: var(--text-light);
+      font-size: 0.8rem;
+    }
+
+    .reading-time {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-light);
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* Lead Paragraph */
+    .article-lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--text-primary);
+      margin-bottom: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-lead::first-letter {
+      font-size: 4.5rem;
+      float: left;
+      line-height: 0.8;
+      margin-right: 0.5rem;
+      margin-top: 0.15rem;
+      font-weight: 600;
+      color: var(--christmas-green);
+      font-style: normal;
+    }
+
+    /* Article Body */
+    .article-body p {
+      margin-bottom: 1.5rem;
+    }
+
+    .article-body h2 {
+      font-size: 2rem;
+      margin-top: 4rem;
+      margin-bottom: 1.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-body h3 {
+      font-size: 1.4rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--forest-light);
+    }
+
+    .article-body ul,
+    .article-body ol {
+      margin: 1.5rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .article-body li {
+      margin-bottom: 0.75rem;
+      padding-left: 0.5rem;
+    }
+
+    .article-body li::marker {
+      color: var(--gold);
+    }
+
+    .article-body strong {
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    /* Pull Quote */
+    .pull-quote {
+      margin: 3rem 0;
+      padding: 2.5rem 0;
+      border-top: 3px solid var(--christmas-green);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--christmas-green);
+      position: relative;
+    }
+
+    /* Timeline Cards */
+    .timeline-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 2rem;
+      margin: 1.5rem 0;
+      position: relative;
+    }
+
+    .timeline-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--gold);
+    }
+
+    .timeline-card.featured {
+      background: var(--christmas-green);
+      color: white;
+      border: none;
+    }
+
+    .timeline-card.featured::before {
+      background: var(--gold);
+    }
+
+    .timeline-card h4 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-card.featured h4 {
+      color: var(--gold);
+    }
+
+    .timeline-card .weeks {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+    }
+
+    .timeline-card.featured .weeks {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .timeline-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .timeline-card li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+      border-bottom: 1px solid var(--cream-dark);
+    }
+
+    .timeline-card.featured li {
+      border-bottom-color: rgba(255,255,255,0.15);
+    }
+
+    .timeline-card li:last-child {
+      border-bottom: none;
+    }
+
+    .timeline-card li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--christmas-green);
+    }
+
+    .timeline-card.featured li::before {
+      color: var(--gold);
+    }
+
+    /* Day Cards */
+    .day-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .day-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+    }
+
+    .day-card h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .day-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .day-card li {
+      padding: 0.4rem 0;
+      padding-left: 1.25rem;
+      position: relative;
+      font-size: 0.95rem;
+    }
+
+    .day-card li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--christmas-green);
+    }
+
+    .day-card.highlight {
+      background: var(--christmas-green);
+      color: white;
+      border: none;
+    }
+
+    .day-card.highlight h4 {
+      color: var(--gold);
+      border-bottom-color: rgba(255,255,255,0.2);
+    }
+
+    .day-card.highlight li::before {
+      color: var(--gold);
+    }
+
+    /* Christmas Day Timeline */
+    .xmas-timeline {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .xmas-slot {
+      background: var(--cream-dark);
+      padding: 1.5rem;
+      border-left: 3px solid var(--gold);
+    }
+
+    .xmas-slot.dinner {
+      background: var(--christmas-green);
+      color: white;
+      border-left-color: var(--gold);
+    }
+
+    .xmas-slot h4 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .xmas-slot.dinner h4 {
+      color: var(--gold);
+    }
+
+    .xmas-slot ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .xmas-slot li {
+      padding: 0.3rem 0;
+      font-size: 0.9rem;
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .xmas-slot li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--cream-dark);
+      border-left: 4px solid var(--gold);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .highlight-box h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+    }
+
+    /* Section Divider */
+    .section-divider {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .section-divider::before {
+      content: '✦';
+      color: var(--christmas-green);
+      font-size: 1.25rem;
+    }
+
+    /* Final Thoughts */
+    .final-thoughts {
+      background: linear-gradient(135deg, var(--christmas-green) 0%, var(--forest) 100%);
+      color: white;
+      padding: 3rem;
+      margin-top: 4rem;
+      text-align: center;
+    }
+
+    .final-thoughts h4 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--gold);
+    }
+
+    .final-thoughts p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.25rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.9);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--forest);
+      color: white;
+      padding: 4rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-links h4 {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1.5rem;
+      }
+
+      .hero-content {
+        padding: 2rem 1.5rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-container {
+        padding: 2.5rem 1.5rem 4rem;
+      }
+
+      .day-grid,
+      .xmas-timeline {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo-container">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Honeybloomharve Logo" class="logo-image">
+        <span class="logo-text">Honeybloomharve</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="article-hero">
+    <div class="hero-content">
+      <span class="article-category">Christmas & Seasonal</span>
+      <h1 class="article-title">Your Complete Christmas Planning Guide</h1>
+      <p class="article-subtitle">Stress-free holiday organisation—timeline, checklists, meal planning, and everything in between</p>
+    </div>
+  </section>
+
+  <!-- Meta Bar -->
+  <div class="meta-bar">
+    <div class="meta-inner">
+      <div class="author-info">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Author" class="author-avatar">
+        <div class="author-details">
+          <div class="author-name">Honeybloomharve</div>
+          <div class="publish-date">3 December 2025</div>
+        </div>
+      </div>
+      <span class="reading-time">15 min read</span>
+    </div>
+  </div>
+
+  <!-- Article Content -->
+  <main class="article-container">
+    
+    <p class="article-lead">The difference between a magical Christmas and a frantic one is usually decided in November—not December 24th. A little planning doesn't kill the magic; it protects it. Here's everything you need to have a stress-free, joyful holiday season.</p>
+
+    <article class="article-body">
+
+      <h2>Why Planning Makes Christmas Better</h2>
+      
+      <p>Let's be honest: nobody dreams of spending Christmas Eve frantically wrapping gifts at midnight, or Christmas morning realising you forgot to buy batteries.</p>
+      
+      <p>Planning ahead means you get to actually enjoy the lights, the music, the moments—instead of running around like a stressed elf wondering if the shops are still open.</p>
+
+      <div class="pull-quote">
+        <blockquote>
+          "Planning doesn't take away the magic of Christmas—it ensures you have the time and energy to actually enjoy it."
+        </blockquote>
+      </div>
+
+      <h2>When to Start Planning</h2>
+      
+      <p>The ideal time to start is <strong>8–12 weeks before Christmas</strong>—that's early to mid-October.</p>
+      
+      <p>But if you're reading this in November or even December, don't panic. You can absolutely still have an organised, joyful holiday. Just start wherever you are.</p>
+
+      <div class="section-divider"></div>
+
+      <h2>Your Christmas Planning Timeline</h2>
+
+      <div class="timeline-card">
+        <h4>October</h4>
+        <div class="weeks">8–10 Weeks Before Christmas</div>
+        <ul>
+          <li>Set your overall budget</li>
+          <li>Make your guest list</li>
+          <li>Decide if you're hosting and what events</li>
+          <li>Start a gift idea list for everyone</li>
+          <li>Book travel or accommodations if needed</li>
+          <li>Begin stocking up on non-perishables and freezer items</li>
+        </ul>
+      </div>
+
+      <div class="timeline-card">
+        <h4>Early November</h4>
+        <div class="weeks">6–8 Weeks Before Christmas</div>
+        <ul>
+          <li>Finalise your menu</li>
+          <li>Make shopping lists (food, gifts, décor)</li>
+          <li>Order holiday cards and photo gifts</li>
+          <li>Start buying gifts—especially online items with long shipping</li>
+          <li>Plan outfits for photos and events</li>
+        </ul>
+      </div>
+
+      <div class="timeline-card featured">
+        <h4>Late November</h4>
+        <div class="weeks">4–6 Weeks Before Christmas</div>
+        <ul>
+          <li>Finish gift shopping</li>
+          <li>Wrap as you go</li>
+          <li>Mail cards and packages</li>
+          <li>Deep clean the house (or schedule professional cleaning)</li>
+          <li>Put up decorations</li>
+          <li>Plan any children's activities or advent calendar</li>
+        </ul>
+      </div>
+
+      <div class="timeline-card">
+        <h4>Early December</h4>
+        <div class="weeks">2–4 Weeks Before Christmas</div>
+        <ul>
+          <li>Final grocery shopping for non-perishables</li>
+          <li>Make and freeze anything possible</li>
+          <li>Confirm guest plans and dietary requirements</li>
+          <li>Clean guest rooms and prepare beds</li>
+          <li>Set up your gift wrapping station</li>
+        </ul>
+      </div>
+
+      <div class="timeline-card">
+        <h4>Week Before Christmas</h4>
+        <div class="weeks">1–2 Weeks Before</div>
+        <ul>
+          <li>Final grocery shop for fresh items</li>
+          <li>Finish any remaining wrapping</li>
+          <li>Prep make-ahead food</li>
+          <li>Clean the house</li>
+          <li>Set up extra tables and chairs if needed</li>
+        </ul>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <h2>The Week of Christmas</h2>
+
+      <div class="day-grid">
+        <div class="day-card">
+          <h4>Monday–Tuesday</h4>
+          <ul>
+            <li>Last-minute grocery run</li>
+            <li>Finish any food prep that can be done early</li>
+            <li>Clean bathrooms and high-traffic areas</li>
+            <li>Set out extra towels and blankets for guests</li>
+          </ul>
+        </div>
+
+        <div class="day-card">
+          <h4>Wednesday</h4>
+          <ul>
+            <li>Prep as much food as possible</li>
+            <li>Set the table (or get everything ready)</li>
+            <li>Charge cameras and phones</li>
+            <li>Do a quick tidy</li>
+          </ul>
+        </div>
+
+        <div class="day-card highlight">
+          <h4>Christmas Eve</h4>
+          <ul>
+            <li>Set the table</li>
+            <li>Chill beverages</li>
+            <li>Prep anything that can be done early</li>
+            <li>Do a final walk-through of your home</li>
+            <li>Relax and get a good night's sleep!</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Christmas Day Timeline</h2>
+      
+      <p>A rough timeline helps you stay on track without feeling rushed. Adjust times based on when you plan to eat.</p>
+
+      <div class="xmas-timeline">
+        <div class="xmas-slot">
+          <h4>Morning</h4>
+          <ul>
+            <li>Put breakfast items in oven</li>
+            <li>Set up coffee and beverages</li>
+            <li>Final kitchen organisation</li>
+          </ul>
+        </div>
+
+        <div class="xmas-slot">
+          <h4>Late Morning / Early Afternoon</h4>
+          <ul>
+            <li>Start prepping main dish</li>
+            <li>Prepare side dishes</li>
+            <li>Set out appetisers</li>
+            <li>Final table check</li>
+          </ul>
+        </div>
+
+        <div class="xmas-slot">
+          <h4>2–3 Hours Before Dinner</h4>
+          <ul>
+            <li>Put main dish in oven</li>
+            <li>Final vegetable prep</li>
+            <li>Make gravy</li>
+            <li>Finish dessert prep</li>
+          </ul>
+        </div>
+
+        <div class="xmas-slot">
+          <h4>1 Hour Before Dinner</h4>
+          <ul>
+            <li>Cook side dishes</li>
+            <li>Heat up make-ahead items</li>
+            <li>Carve meat (if applicable)</li>
+            <li>Set out final touches</li>
+          </ul>
+        </div>
+
+        <div class="xmas-slot dinner">
+          <h4>Dinner Time</h4>
+          <ul>
+            <li>Serve and enjoy!</li>
+            <li>Take photos</li>
+            <li>Be present and have fun</li>
+          </ul>
+        </div>
+
+        <div class="xmas-slot">
+          <h4>After Dinner</h4>
+          <ul>
+            <li>Dessert and coffee</li>
+            <li>Gift exchange (if doing)</li>
+            <li>Relax and enjoy the evening</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <h2>Remember</h2>
+
+      <div class="highlight-box">
+        <h4>Things Don't Have to Be Perfect</h4>
+        <p>A relaxed, happy host makes for a better Christmas than a perfect meal with a stressed-out host. If something doesn't go as planned, laugh it off. These moments become the stories you'll tell for years.</p>
+      </div>
+
+      <h2>Your Stress-Free Christmas Starts Now</h2>
+      
+      <p>Use this guide as your starting point. Adapt it to fit your family, your traditions, and your budget.</p>
+      
+      <p>The goal isn't perfection. It's creating a Christmas that feels manageable, meaningful, and magical.</p>
+      
+      <p><strong>Start early. Plan ahead. Then relax and enjoy the season.</strong></p>
+
+      <div class="final-thoughts">
+        <h4>Final Thought</h4>
+        <p>The goal isn't perfection. It's creating a Christmas that feels manageable, meaningful, and magical.</p>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Honeybloomharve</h3>
+        <p>Practical home care and gardening solutions for everyday living. Thoughtful advice for creating spaces that work beautifully.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Honeybloomharve. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Winter is coming—and so are the mice. Discover the definitive three-part prevention strategy: seal every gap, eliminate attractants, and monitor relentlessly.">
+  <meta name="keywords" content="mouse prevention, winter mice, rodent exclusion, seal house for winter, pest control, home maintenance">
+  <meta name="author" content="Honeybloomharve">
+  <title>The Mouse Prevention Strategy That Actually Works | Honeybloomharve</title>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Mouse Prevention Strategy That Actually Works"/>
+  <meta property="og:description" content="Mice are already scouting your home for winter. Learn how to seal gaps, eliminate food sources, and monitor effectively—before you see one on your counter."/>
+  <meta property="og:type" content="article"/>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #1a3a2f;
+      --forest-light: #2d5a4a;
+      --cream: #faf8f5;
+      --cream-dark: #f3f0eb;
+      --burgundy: #8b3a3a;
+      --gold: #c9a959;
+      --soft-pink: #e8c7c1;
+      --text-primary: #2c2c2c;
+      --text-secondary: #5a5a5a;
+      --text-light: #8a8a8a;
+      --border: #e5e0d8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-primary);
+      line-height: 1.8;
+      font-size: 17px;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--forest);
+    }
+
+    /* Header/Navigation */
+    .site-header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-image {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--soft-pink);
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    /* Hero Section */
+    .article-hero {
+      position: relative;
+      background: var(--forest);
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      padding: 4rem 3rem;
+      color: white;
+      text-align: center;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: inline-block;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 0.25rem;
+    }
+
+    .article-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 400;
+      color: white;
+      margin-bottom: 1.5rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.15;
+    }
+
+    .article-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.5;
+    }
+
+    /* Featured Image */
+    .featured-image {
+      margin: 0 -2rem 3rem;
+    }
+
+    .featured-image img {
+      width: 100%;
+      height: auto;
+      max-height: 500px;
+      object-fit: cover;
+    }
+
+    .featured-image figcaption {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      font-style: italic;
+      text-align: center;
+      margin-top: 1rem;
+      padding: 0 2rem;
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--cream-dark);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .author-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .author-details {
+      font-size: 0.85rem;
+    }
+
+    .author-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      color: var(--forest);
+      font-size: 1rem;
+    }
+
+    .publish-date {
+      color: var(--text-light);
+      font-size: 0.8rem;
+    }
+
+    .reading-time {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-light);
+    }
+
+    /* Main Article Layout */
+    .article-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* Lead Paragraph */
+    .article-lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--text-primary);
+      margin-bottom: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-lead::first-letter {
+      font-size: 4.5rem;
+      float: left;
+      line-height: 0.8;
+      margin-right: 0.5rem;
+      margin-top: 0.15rem;
+      font-weight: 600;
+      color: var(--forest);
+      font-style: normal;
+    }
+
+    /* Article Body */
+    .article-body p {
+      margin-bottom: 1.5rem;
+    }
+
+    .article-body h2 {
+      font-size: 2rem;
+      margin-top: 4rem;
+      margin-bottom: 1.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-body h3 {
+      font-size: 1.4rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--forest-light);
+    }
+
+    .article-body ul,
+    .article-body ol {
+      margin: 1.5rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .article-body li {
+      margin-bottom: 0.75rem;
+      padding-left: 0.5rem;
+    }
+
+    .article-body li::marker {
+      color: var(--gold);
+    }
+
+    .article-body strong {
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    /* Pull Quote */
+    .pull-quote {
+      margin: 3rem 0;
+      padding: 2.5rem 0;
+      border-top: 3px solid var(--forest);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--forest);
+      position: relative;
+    }
+
+    .pull-quote cite {
+      display: block;
+      margin-top: 1rem;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.8rem;
+      font-style: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-light);
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--cream-dark);
+      border-left: 4px solid var(--gold);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .highlight-box h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .highlight-box ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .highlight-box li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .highlight-box li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    /* Article Images */
+    .article-image {
+      margin: 3rem -2rem;
+      position: relative;
+    }
+
+    .article-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .article-image figcaption {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      font-style: italic;
+      margin-top: 0.75rem;
+      padding: 0 2rem;
+    }
+
+    /* Info Card */
+    .info-card {
+      background: var(--forest);
+      color: white;
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .info-card h4 {
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .info-card p {
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 0;
+      font-size: 1rem;
+    }
+
+    /* Checklist */
+    .checklist {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .checklist h4 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .checklist ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .checklist li {
+      padding: 0.6rem 0;
+      padding-left: 2rem;
+      position: relative;
+      border-bottom: 1px solid var(--cream-dark);
+    }
+
+    .checklist li:last-child {
+      border-bottom: none;
+    }
+
+    .checklist li::before {
+      content: '☐';
+      position: absolute;
+      left: 0;
+      color: var(--forest);
+      font-size: 1.1rem;
+    }
+
+    /* Final Thoughts Box */
+    .final-thoughts {
+      background: linear-gradient(135deg, var(--cream-dark) 0%, var(--cream) 100%);
+      border: 1px solid var(--border);
+      padding: 2.5rem;
+      margin-top: 4rem;
+      text-align: center;
+    }
+
+    .final-thoughts h4 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .final-thoughts p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Divider */
+    .section-divider {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .section-divider::before {
+      content: '❧';
+      color: var(--gold);
+      font-size: 1.5rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--forest);
+      color: white;
+      padding: 4rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-links h4 {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1.5rem;
+      }
+
+      .hero-content {
+        padding: 2rem 1.5rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-container {
+        padding: 2.5rem 1.5rem 4rem;
+      }
+
+      .article-image {
+        margin: 2rem -1.5rem;
+      }
+
+      .article-image figcaption {
+        padding: 0 1.5rem;
+      }
+
+      .featured-image {
+        margin: 0 -1.5rem 2rem;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo-container">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Honeybloomharve Logo" class="logo-image">
+        <span class="logo-text">Honeybloomharve</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="about us.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="article-hero">
+    <div class="hero-content">
+      <span class="article-category">Home & Maintenance</span>
+      <h1 class="article-title">The Mouse Prevention Strategy That Actually Works</h1>
+      <p class="article-subtitle">Winter is coming—and so are the mice. The definitive guide to sealing your home before the cold sets in</p>
+    </div>
+  </section>
+
+  <!-- Meta Bar -->
+  <div class="meta-bar">
+    <div class="meta-inner">
+      <div class="author-info">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Author" class="author-avatar">
+        <div class="author-details">
+          <div class="author-name">Honeybloomharve</div>
+          <div class="publish-date">3 December 2025</div>
+        </div>
+      </div>
+      <span class="reading-time">12 min read</span>
+    </div>
+  </div>
+
+  <!-- Article Content -->
+  <main class="article-container">
+    
+    <p class="article-lead">Mice are already scouting your home for winter. Learn how to seal gaps the size of a dime, eliminate food sources, and monitor like a hawk—before you see one on your counter. Because by the time you spot a mouse, you almost certainly have several more you haven't seen.</p>
+
+    <figure class="article-image featured-image">
+      <img src="mouseprevention2.avif" alt="Winter mouse prevention - sealing your home">
+      <figcaption>Preparation is key: seal entry points before the cold weather arrives</figcaption>
+    </figure>
+
+    <article class="article-body">
+
+      <h2>We Need to Talk About Mice</h2>
+      
+      <p>We need to have an uncomfortable conversation about mice. Not the "oh look, a cute little field mouse" conversation. The "it's getting cold outside and rodents are actively planning their invasion of your home right now" conversation.</p>
+      
+      <p>Last November—actually, early October, I remember because I was still in denial that fall was here—a frantic call came through. "I just saw a mouse. In my kitchen. On my counter. WHERE I MAKE FOOD."</p>
+      
+      <p>And here's the thing: by the time you see one mouse, you probably have several. Mice don't travel solo. They're not lone wolves. They're more like "where there's one, there's at least five" situations.</p>
+      
+      <p>So we need to talk about prevention. Not what to do after you already have mice—that's a whole other nightmare—but what to do NOW, before the temperature drops and every mouse in a five-mile radius decides your house looks warm and inviting.</p>
+
+      <h2>The Winter Mouse Reality Check</h2>
+      
+      <p>Here's what nobody tells you until it's too late: mice start looking for winter housing in early fall. Not when it's already freezing. When it first starts getting chilly at night. Like, September and October. When you're still thinking "it's basically still summer" and mice are thinking "time to find a cozy spot for the next six months."</p>
+
+      <div class="pull-quote">
+        <blockquote>
+          "By the time I got around to 'dealing with it,' they were already inside. Multiple mice. Nesting in my insulation. Living their best rodent life while I slept twenty feet away."
+        </blockquote>
+      </div>
+
+      <p>It was horrifying. And completely preventable if action had been taken earlier.</p>
+
+      <h3>Why Mice Want Your House So Badly</h3>
+      
+      <p>Mice need three things: food, water, and warmth. Your house has all three in abundance.</p>
+      
+      <ul>
+        <li><strong>Food:</strong> Crumbs in your kitchen, pet food left out, pantry items in their original packaging (which mice can chew through easily), snacks you forgot in your bag, that box of crackers you opened six months ago and left in the cupboard.</li>
+        <li><strong>Water:</strong> Leaky pipes, pet water bowls, condensation, that small drip under your sink you keep meaning to fix.</li>
+        <li><strong>Warmth:</strong> Your insulation, your walls, the space behind your appliances, anywhere heat escapes from your living space into the structure of your house.</li>
+      </ul>
+
+      <div class="info-card">
+        <h4>The Dime Test</h4>
+        <p>Mice can squeeze through a gap the size of a dime. If you can fit a pencil through a gap, a mouse can fit through it. That quarter-inch space around a pipe? That's a mouse motorway.</p>
+      </div>
+
+      <h2>The "Foolproof" Method</h2>
+      
+      <p>Look, I hate to break it to you, but there's no truly foolproof method to keep mice out. If a mouse is determined enough and your house has an entry point, they'll find it.</p>
+      
+      <p>BUT—and this is important—you can make your house unappealing enough and sealed up enough that mice will choose literally any other house before yours.</p>
+      
+      <p>Think of it like home security. You can't make your house impossible to break into, but you can make it enough of a hassle that burglars will go bother your neighbour instead. Same concept with mice.</p>
+
+      <div class="highlight-box">
+        <h4>The Three-Part Strategy</h4>
+        <ul>
+          <li><strong>Part One: Exclusion</strong> — keep them out physically</li>
+          <li><strong>Part Two: Elimination</strong> — remove what attracts them</li>
+          <li><strong>Part Three: Monitoring</strong> — catch problems early</li>
+        </ul>
+      </div>
+
+      <p>Most people only do one or two of these. You need all three. Jennifer only did elimination—kept her house clean, stored food properly. Still got mice because her house had gaps. Amanda only did exclusion—sealed up holes. Still got mice because she left food accessible.</p>
+      
+      <p>You need to do everything. Sorry. I wish there was a shortcut. There isn't.</p>
+
+      <figure class="article-image">
+        <img src="mouseprevention3.avif" alt="Three-part mouse prevention strategy">
+        <figcaption>A comprehensive approach combines sealing, cleaning, and monitoring</figcaption>
+      </figure>
+
+      <div class="section-divider"></div>
+
+      <h2>Part One: Exclusion</h2>
+      
+      <p>This is the most labor-intensive part, but also the most important. You're basically doing a forensic examination of your entire house, looking for any gap, crack, or hole that a mouse could possibly use to get inside.</p>
+
+      <h3>The Exterior Inspection</h3>
+      
+      <p>Start outside. Walk around your entire house and look for:</p>
+      
+      <ul>
+        <li>Gaps around pipes, wires, and cables where they enter your house</li>
+        <li>Cracks in the foundation</li>
+        <li>Gaps under doors (including garage doors)</li>
+        <li>Damaged or missing vent covers</li>
+        <li>Holes in soffits and fascia boards</li>
+        <li>Gaps around windows</li>
+        <li>Any opening larger than a dime</li>
+      </ul>
+
+      <div class="checklist">
+        <h4>Sealing Materials You'll Need</h4>
+        <ul>
+          <li>Steel wool (mice can't chew through it)</li>
+          <li>Copper mesh (lasts longer than steel wool)</li>
+          <li>Expanding foam sealant</li>
+          <li>Caulk for smaller gaps</li>
+          <li>Hardware cloth for larger openings</li>
+          <li>Door sweeps</li>
+          <li>Weather stripping</li>
+        </ul>
+      </div>
+
+      <h3>The Interior Inspection</h3>
+      
+      <p>Now do the same thing inside. Check:</p>
+      
+      <ul>
+        <li>Under kitchen and bathroom sinks (around pipes)</li>
+        <li>Behind appliances (stove, refrigerator, dishwasher)</li>
+        <li>Around dryer vents</li>
+        <li>In closets, especially where pipes run through walls</li>
+        <li>Around electrical outlets and switches</li>
+        <li>In the basement and attic</li>
+        <li>Around water heater connections</li>
+      </ul>
+
+      <div class="section-divider"></div>
+
+      <h2>Part Two: Elimination</h2>
+      
+      <p>Even if mice can get into your house, you want to make sure there's nothing waiting for them when they arrive. No food, no water, no comfortable nesting materials.</p>
+
+      <h3>Food Storage</h3>
+      
+      <p>Mice can chew through cardboard, thin plastic, and paper. They cannot chew through glass, thick plastic, or metal.</p>
+      
+      <ul>
+        <li>Transfer all dry goods (cereal, flour, sugar, rice, pasta) to airtight containers</li>
+        <li>Don't leave fruit on the counter overnight</li>
+        <li>Store pet food in sealed containers, not the original bags</li>
+        <li>Pick up pet food bowls overnight</li>
+        <li>Clean up crumbs immediately, especially under appliances</li>
+        <li>Take out garbage regularly</li>
+        <li>Don't leave dirty dishes in the sink overnight</li>
+      </ul>
+
+      <h3>Water Sources</h3>
+      
+      <ul>
+        <li>Fix leaky pipes immediately</li>
+        <li>Don't let water accumulate anywhere</li>
+        <li>Empty pet water bowls overnight</li>
+        <li>Check for condensation around pipes</li>
+        <li>Make sure your home's humidity isn't too high</li>
+      </ul>
+
+      <h3>Nesting Materials</h3>
+      
+      <p>Mice love paper, fabric, and insulation for nesting. Keep things tidy:</p>
+      
+      <ul>
+        <li>Don't store cardboard boxes in the basement or garage</li>
+        <li>Keep storage areas organized and elevated off the floor</li>
+        <li>Store seasonal items in plastic bins, not cardboard</li>
+        <li>Don't let newspapers or magazines pile up</li>
+      </ul>
+
+      <div class="section-divider"></div>
+
+      <h2>Part Three: Monitoring</h2>
+      
+      <p>Even with perfect exclusion and elimination, you need to monitor for mouse activity. Early detection is everything.</p>
+
+      <h3>Set Up Monitoring Stations</h3>
+      
+      <p>Place snap traps or bait stations in strategic locations:</p>
+      
+      <ul>
+        <li>Along walls (mice run along edges, not across open spaces)</li>
+        <li>Behind appliances</li>
+        <li>In the basement and attic</li>
+        <li>Near potential entry points</li>
+        <li>In the garage</li>
+      </ul>
+
+      <div class="info-card">
+        <h4>A Note on Traps</h4>
+        <p>Even if you don't have mice, keep a few traps set as an early warning system. If you catch something, you know you have a breach somewhere and can address it before the problem escalates.</p>
+      </div>
+
+      <h3>Signs to Watch For</h3>
+      
+      <ul>
+        <li>Droppings (small, dark, rice-shaped)</li>
+        <li>Gnaw marks on food packaging or wood</li>
+        <li>Scratching sounds in walls, especially at night</li>
+        <li>Nests (shredded paper, fabric, insulation)</li>
+        <li>Grease marks along walls (mice have oily fur)</li>
+        <li>An unusual musty odour</li>
+      </ul>
+
+      <figure class="article-image">
+        <img src="mouseprevention4.avif" alt="Effective mouse prevention and monitoring techniques">
+        <figcaption>Regular monitoring catches problems before they become infestations</figcaption>
+      </figure>
+
+      <h2>The Real Talk About Mouse Prevention</h2>
+      
+      <p>Here's the uncomfortable truth: you can do everything right and still end up with a mouse. Houses settle. New gaps appear. A mouse gets creative. Life happens.</p>
+      
+      <p>The goal isn't perfection. The goal is making your house the least attractive option in the neighbourhood, catching any incursions early, and dealing with them quickly before they become infestations.</p>
+      
+      <p>Do the work in early fall before mice start looking for winter housing. Seal the gaps. Store food properly. Set up monitoring. Check your work regularly.</p>
+
+      <div class="final-thoughts">
+        <h4>Final Thought</h4>
+        <p>There's no truly foolproof way to keep mice out forever, but thorough exclusion, food elimination, and regular monitoring will make your house the least attractive option on the block. Your future self will thank you.</p>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Honeybloomharve</h3>
+        <p>Practical home care and gardening solutions for everyday living. Thoughtful advice for creating spaces that work beautifully.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Honeybloomharve. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

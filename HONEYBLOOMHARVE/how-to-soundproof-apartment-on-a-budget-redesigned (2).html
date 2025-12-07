@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practical, realistic apartment soundproofing advice for renters on a budget. What actually works, what's a waste of money, and how to have the landlord conversation.">
+  <meta name="keywords" content="apartment soundproofing, reduce noise, seal gaps, acoustic panels, white noise, rental noise solutions">
+  <meta name="author" content="Honeybloomharve">
+  <title>The Soundproofing Situation Nobody Prepares You For | Honeybloomharve</title>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Soundproofing Situation Nobody Prepares You For"/>
+  <meta property="og:description" content="True soundproofing in a rental is basically impossible. But making things significantly better is absolutely doable."/>
+  <meta property="og:type" content="article"/>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #1a3a2f;
+      --forest-light: #2d5a4a;
+      --cream: #faf8f5;
+      --cream-dark: #f3f0eb;
+      --burgundy: #8b3a3a;
+      --gold: #c9a959;
+      --soft-pink: #e8c7c1;
+      --text-primary: #2c2c2c;
+      --text-secondary: #5a5a5a;
+      --text-light: #8a8a8a;
+      --border: #e5e0d8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-primary);
+      line-height: 1.8;
+      font-size: 17px;
+      font-weight: 300;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--forest);
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-image {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--soft-pink);
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    /* Hero */
+    .article-hero {
+      position: relative;
+      background: var(--forest);
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 900px;
+      padding: 4rem 3rem;
+      color: white;
+      text-align: center;
+    }
+
+    .article-category {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: inline-block;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 0.25rem;
+    }
+
+    .article-title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 400;
+      color: white;
+      margin-bottom: 1.5rem;
+      max-width: 750px;
+      line-height: 1.15;
+    }
+
+    .article-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      max-width: 600px;
+      line-height: 1.5;
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--cream-dark);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .author-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .author-details {
+      font-size: 0.85rem;
+    }
+
+    .author-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      color: var(--forest);
+      font-size: 1rem;
+    }
+
+    .publish-date {
+      color: var(--text-light);
+      font-size: 0.8rem;
+    }
+
+    .reading-time {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-light);
+    }
+
+    /* Article Container */
+    .article-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* Lead Paragraph */
+    .article-lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--text-primary);
+      margin-bottom: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-lead::first-letter {
+      font-size: 4.5rem;
+      float: left;
+      line-height: 0.8;
+      margin-right: 0.5rem;
+      margin-top: 0.15rem;
+      font-weight: 600;
+      color: var(--forest);
+      font-style: normal;
+    }
+
+    /* Article Body */
+    .article-body p {
+      margin-bottom: 1.5rem;
+    }
+
+    .article-body h2 {
+      font-size: 2rem;
+      margin-top: 4rem;
+      margin-bottom: 1.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .article-body h3 {
+      font-size: 1.4rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--forest-light);
+    }
+
+    .article-body ul,
+    .article-body ol {
+      margin: 1.5rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .article-body li {
+      margin-bottom: 0.75rem;
+      padding-left: 0.5rem;
+    }
+
+    .article-body li::marker {
+      color: var(--gold);
+    }
+
+    .article-body strong {
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    /* Pull Quote */
+    .pull-quote {
+      margin: 3rem 0;
+      padding: 2.5rem 0;
+      border-top: 3px solid var(--forest);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pull-quote blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--forest);
+      position: relative;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--cream-dark);
+      border-left: 4px solid var(--gold);
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .highlight-box h4 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+    }
+
+    /* Article Images */
+    .article-image {
+      margin: 3rem -2rem;
+      position: relative;
+    }
+
+    .article-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .article-image figcaption {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      font-style: italic;
+      margin-top: 0.75rem;
+      padding: 0 2rem;
+    }
+
+    /* Info Card */
+    .info-card {
+      background: var(--forest);
+      color: white;
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .info-card h4 {
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .info-card p {
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+
+    .info-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0 0;
+    }
+
+    .info-card li {
+      padding: 0.4rem 0;
+      color: rgba(255,255,255,0.9);
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .info-card li::before {
+      content: '✗';
+      position: absolute;
+      left: 0;
+      color: #e8c7c1;
+    }
+
+    /* Noise Type Cards */
+    .noise-types {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin: 2.5rem 0;
+    }
+
+    .noise-card {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+    }
+
+    .noise-card.impact {
+      border-left: 4px solid var(--burgundy);
+    }
+
+    .noise-card.airborne {
+      border-left: 4px solid var(--forest);
+    }
+
+    .noise-card h4 {
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .noise-card .difficulty {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+    }
+
+    .noise-card.impact .difficulty {
+      color: var(--burgundy);
+    }
+
+    .noise-card.airborne .difficulty {
+      color: var(--forest);
+    }
+
+    .noise-card p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* Budget Tiers */
+    .budget-tier {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 2rem;
+      margin: 1.5rem 0;
+      position: relative;
+    }
+
+    .budget-tier::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: var(--gold);
+    }
+
+    .budget-tier.moderate::before {
+      background: var(--forest-light);
+    }
+
+    .budget-tier.serious::before {
+      background: var(--forest);
+    }
+
+    .budget-tier h4 {
+      font-size: 1.25rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .budget-tier .price {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-bottom: 1rem;
+    }
+
+    .budget-tier ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .budget-tier li {
+      padding: 0.4rem 0;
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .budget-tier li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--forest);
+    }
+
+    /* Room Cards */
+    .room-card {
+      background: var(--cream-dark);
+      padding: 2rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+
+    .room-card h4 {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .room-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .room-card li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .room-card li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    /* Section Divider */
+    .section-divider {
+      text-align: center;
+      margin: 3rem 0;
+    }
+
+    .section-divider::before {
+      content: '❧';
+      color: var(--gold);
+      font-size: 1.5rem;
+    }
+
+    /* Final Thoughts */
+    .final-thoughts {
+      background: linear-gradient(135deg, var(--cream-dark) 0%, var(--cream) 100%);
+      border: 1px solid var(--border);
+      padding: 2.5rem;
+      margin-top: 4rem;
+      text-align: center;
+    }
+
+    .final-thoughts h4 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .final-thoughts p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--forest);
+      color: white;
+      padding: 4rem 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-links h4 {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+      font-weight: 400;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        gap: 1.5rem;
+      }
+
+      .hero-content {
+        padding: 2rem 1.5rem;
+      }
+
+      .article-title {
+        font-size: 2rem;
+      }
+
+      .article-container {
+        padding: 2.5rem 1.5rem 4rem;
+      }
+
+      .article-image {
+        margin: 2rem -1.5rem;
+      }
+
+      .article-image figcaption {
+        padding: 0 1.5rem;
+      }
+
+      .noise-types {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo-container">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Honeybloomharve Logo" class="logo-image">
+        <span class="logo-text">Honeybloomharve</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about us.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="article-hero">
+    <div class="hero-content">
+      <span class="article-category">Home & Living</span>
+      <h1 class="article-title">The Soundproofing Situation Nobody Prepares You For</h1>
+      <p class="article-subtitle">What actually works, what's a waste of money, and the honest truth about apartment noise</p>
+    </div>
+  </section>
+
+  <!-- Meta Bar -->
+  <div class="meta-bar">
+    <div class="meta-inner">
+      <div class="author-info">
+        <img src="9a81344b-d76a-4f40-bc35-ac910bea5dad.jpg" alt="Author" class="author-avatar">
+        <div class="author-details">
+          <div class="author-name">Honeybloomharve</div>
+          <div class="publish-date">3 December 2025</div>
+        </div>
+      </div>
+      <span class="reading-time">18 min read</span>
+    </div>
+  </div>
+
+  <!-- Article Content -->
+  <main class="article-container">
+    
+    <p class="article-lead">Let's have an honest conversation about apartment noise. Not the polite "oh, my neighbours are occasionally a bit loud" conversation—the real one. The "I can hear my upstairs neighbour's entire phone conversation at 11 PM" conversation. True soundproofing in a rental is basically impossible. But making things significantly better? Absolutely doable.</p>
+
+    <article class="article-body">
+
+      <h2>The Apartment Noise Reality Check</h2>
+      
+      <p>Here's the truth nobody tells you when you sign that lease: you're not just renting an apartment. You're renting a box that shares walls, floors, and ceilings with other boxes full of people living their lives at volumes you can't control.</p>
+      
+      <p>And while true soundproofing—the kind that involves rebuilding walls with mass-loaded vinyl and resilient channels—isn't happening in a rental, there's a lot you can do to make your space significantly quieter.</p>
+
+      <div class="pull-quote">
+        <blockquote>
+          "You can't rebuild the walls—but you can absolutely change how you live in them."
+        </blockquote>
+      </div>
+
+      <figure class="article-image">
+        <img src="sound proof apartment.avif" alt="Apartment interior showing soundproofing challenges">
+        <figcaption>Understanding where noise enters your space is the first step to reducing it</figcaption>
+      </figure>
+
+      <h2>What "Soundproofing" Actually Means</h2>
+      
+      <p>Marketing uses "soundproofing" loosely. Very loosely. That £30 foam panel on Amazon isn't going to soundproof anything—it's designed for echo reduction in recording studios, not blocking your neighbour's bass.</p>
+      
+      <p>True soundproofing means blocking sound transmission through mass, air gaps, and construction details. Things you usually can't change in a rental.</p>
+      
+      <p>What you <em>can</em> do falls into three categories:</p>
+      
+      <ul>
+        <li><strong>Sound dampening</strong> — absorbing sound waves to reduce echo and reverberation</li>
+        <li><strong>Sound masking</strong> — covering unwanted noise with pleasant background sounds</li>
+        <li><strong>Gap sealing</strong> — reducing transmission through weak spots and openings</li>
+      </ul>
+
+      <div class="noise-types">
+        <div class="noise-card impact">
+          <h4>Impact Noise</h4>
+          <div class="difficulty">Harder to fix</div>
+          <p>Footsteps, furniture moving, items dropping. Travels through the structure itself—floors, walls, ceilings.</p>
+        </div>
+        <div class="noise-card airborne">
+          <h4>Airborne Noise</h4>
+          <div class="difficulty">Easier to reduce</div>
+          <p>Voices, TV, music. Travels through air and gaps—doors, windows, outlets, vents.</p>
+        </div>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <h2>What Doesn't Work (Save Your Money)</h2>
+      
+      <p>Before we talk solutions, let's talk about the things that are mostly marketing nonsense:</p>
+
+      <div class="info-card">
+        <h4>Skip These</h4>
+        <ul>
+          <li>Egg cartons (fire hazard, ineffective)</li>
+          <li>Cheap foam panels for noise blocking (they're for echo, not soundproofing)</li>
+          <li>Soundproof paint (marginal difference at best)</li>
+          <li>Thin door sweeps from the pound shop</li>
+          <li>Single-layer curtains marketed as "soundproof"</li>
+        </ul>
+      </div>
+
+      <h2>What Actually Works</h2>
+
+      <h3>1. Seal the Gaps</h3>
+      <p>Sound travels through air. Where air can pass, sound follows. Start by sealing:</p>
+      <ul>
+        <li>Door frames with weatherstripping</li>
+        <li>Bottom of doors with proper sweeps (the heavier, the better)</li>
+        <li>Electrical outlets with foam gaskets</li>
+        <li>Window frames with acoustic caulk</li>
+        <li>Any visible gaps around pipes or vents</li>
+      </ul>
+
+      <h3>2. Add Mass to Walls</h3>
+      <p>The more mass between you and the noise, the less sound gets through. Renter-friendly options:</p>
+      <ul>
+        <li>Bookcases filled with books against shared walls</li>
+        <li>Heavy tapestries or quilted wall hangings</li>
+        <li>Mass-loaded vinyl behind furniture (removable)</li>
+        <li>Acoustic panels (the real ones, not foam squares)</li>
+      </ul>
+
+      <h3>3. Soft Surfaces Everywhere</h3>
+      <p>Hard surfaces reflect sound. Soft surfaces absorb it.</p>
+      <ul>
+        <li>Thick rugs with dense pads underneath</li>
+        <li>Heavy curtains (look for "thermal" or "blackout" weight)</li>
+        <li>Upholstered furniture rather than hard surfaces</li>
+        <li>Fabric wall art and textile decorations</li>
+      </ul>
+
+      <h3>4. White Noise and Sound Masking</h3>
+      <p>Sometimes the best solution is covering the noise with something more pleasant:</p>
+      <ul>
+        <li>White noise machines (better than apps for sleep)</li>
+        <li>Air purifiers (functional and provide ambient sound)</li>
+        <li>Fans positioned strategically</li>
+        <li>Brown noise or pink noise for deeper frequencies</li>
+      </ul>
+
+      <figure class="article-image">
+        <img src="soundproof2.avif" alt="Effective soundproofing solutions and room treatments">
+        <figcaption>Layering solutions—rugs, curtains, soft furnishings—creates cumulative noise reduction</figcaption>
+      </figure>
+
+      <div class="section-divider"></div>
+
+      <h2>The Room-by-Room Approach</h2>
+
+      <div class="room-card">
+        <h4>Bedroom — Priority #1</h4>
+        <ul>
+          <li>Door sweep + weatherstripping (biggest impact)</li>
+          <li>Heavy blackout curtains</li>
+          <li>Thick rug beside the bed</li>
+          <li>White noise machine on the nightstand</li>
+          <li>Acoustic panels on shared walls if landlord permits</li>
+        </ul>
+      </div>
+
+      <div class="room-card">
+        <h4>Home Office</h4>
+        <ul>
+          <li>Acoustic panels behind your desk/camera view</li>
+          <li>Bookcase on the noisiest wall</li>
+          <li>Noise-cancelling headphones for calls</li>
+          <li>Rug under the desk area</li>
+        </ul>
+      </div>
+
+      <div class="room-card">
+        <h4>Living Areas</h4>
+        <ul>
+          <li>Large area rugs with thick pads</li>
+          <li>Heavy curtains on all windows</li>
+          <li>Soft, upholstered furniture</li>
+          <li>Bookcases and art on shared walls</li>
+        </ul>
+      </div>
+
+      <h2>Specific Neighbour Situations</h2>
+
+      <h3>Loud TV or Voices Through Walls</h3>
+      <p>This is airborne noise—your best bet. Seal gaps around outlets, add mass to the shared wall (bookcases, panels), and consider a white noise machine to mask what gets through. Sometimes a polite note asking for quieter volumes after 10 PM works wonders.</p>
+
+      <h3>Heavy Walkers Upstairs</h3>
+      <p>Impact noise is structural and the hardest to solve. Ceiling panels exist but are expensive and may require landlord approval. Your realistic options: thick rugs (ask your upstairs neighbour to add some), white noise for sleeping, and quality earplugs.</p>
+
+      <div class="highlight-box">
+        <h4>The Human Fix</h4>
+        <p>Often the quickest solution is simply talking to your neighbours. People genuinely don't realise how much sound travels. A friendly conversation about keeping volumes down after certain hours costs nothing and frequently works.</p>
+      </div>
+
+      <h2>The Budget Breakdown</h2>
+
+      <div class="budget-tier">
+        <h4>Minimal Investment</h4>
+        <div class="price">£50–£150</div>
+        <ul>
+          <li>Quality door sweep</li>
+          <li>Weatherstripping for door frame</li>
+          <li>Outlet foam gaskets</li>
+          <li>White noise machine</li>
+          <li>Draft stoppers</li>
+        </ul>
+      </div>
+
+      <div class="budget-tier moderate">
+        <h4>Moderate Investment</h4>
+        <div class="price">£300–£600</div>
+        <ul>
+          <li>Everything above, plus:</li>
+          <li>Heavy blackout curtains (2-3 rooms)</li>
+          <li>Large thick rug with dense pad</li>
+          <li>6–10 quality acoustic panels</li>
+          <li>Bookcase for shared wall</li>
+        </ul>
+      </div>
+
+      <div class="budget-tier serious">
+        <h4>Serious Investment</h4>
+        <div class="price">£1,000+</div>
+        <ul>
+          <li>Everything above, plus:</li>
+          <li>Window inserts (removable secondary glazing)</li>
+          <li>Custom heavy curtains</li>
+          <li>Professional acoustic consultation</li>
+          <li>Mass-loaded vinyl installation</li>
+        </ul>
+      </div>
+
+      <h2>The Landlord Conversation</h2>
+      
+      <p>If noise is a persistent problem, you may need to involve your landlord. Here's how to approach it:</p>
+      
+      <ul>
+        <li><strong>Document everything</strong> — dates, times, duration, type of noise</li>
+        <li><strong>Know your lease</strong> — check quiet hours and noise clauses</li>
+        <li><strong>Present solutions, not just complaints</strong> — "Could we discuss installing weather stripping?" works better than "This is unbearable"</li>
+        <li><strong>Offer to contribute</strong> — splitting costs for permanent improvements shows good faith</li>
+        <li><strong>Be professional</strong> — written communication creates a paper trail</li>
+      </ul>
+
+      <h2>The Things Nobody Mentions</h2>
+      
+      <ul>
+        <li><strong>Sometimes you just need to move.</strong> Some buildings are fundamentally poorly constructed. No amount of rugs will fix paper-thin walls.</li>
+        <li><strong>Your brain adapts.</strong> What feels impossible the first week often becomes background noise within a month.</li>
+        <li><strong>Noise tolerance varies with stress.</strong> When you're anxious or tired, everything sounds louder. Address the stress too.</li>
+        <li><strong>You might be the noisy neighbour.</strong> Before complaining, honestly assess your own noise levels.</li>
+      </ul>
+
+      <div class="final-thoughts">
+        <h4>Final Thought</h4>
+        <p>Perfect soundproofing in a rental is a fantasy. Significant improvement is absolutely achievable. Focus on sealing gaps, adding mass and soft surfaces, and using sound masking. Accept that some noise is inevitable—and when it's truly intolerable, prioritise your sleep and wellbeing. Noise-cancelling headphones are not cheating.</p>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Honeybloomharve</h3>
+        <p>Practical home care and gardening solutions for everyday living. Thoughtful advice for creating spaces that work beautifully.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about us.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Honeybloomharve. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
